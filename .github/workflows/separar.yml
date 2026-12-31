@@ -1,0 +1,17 @@
+# Copia mapas e músicas para releases próprios. Só acrescenta.
+name: Separar releases
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: separar
+jobs:
+  copiar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/separar/separar.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
