@@ -1,0 +1,3416 @@
+{
+"504702552": [
+{
+"name": "AcademyRoom.zip",
+"size": 6951969,
+"digest": "sha256:3b91bafed0e59a97eefa8ca866c17a09d35590b338efea36abae4cb9847d39d8",
+"from": "conteudo-stages"
+},
+{
+"name": "Acropolis.zip",
+"size": 5687326,
+"digest": "sha256:bd1b4b7050769d9136b9921f7a58374e1edf59efb117ee50bf5429dbd46e1756",
+"from": "conteudo-stages"
+},
+{
+"name": "AestheticField.zip",
+"size": 5416853,
+"digest": "sha256:a8017c3a6c9598d63ecd16848d41d676cf128ea410d7918aee79a037645029dd",
+"from": "conteudo-stages"
+},
+{
+"name": "Aincrad.zip",
+"size": 3033463,
+"digest": "sha256:42d10f9a77f633398616e289e67f8b5f13c5efae4d28ec06239f8122678f29c1",
+"from": "conteudo-stages"
+},
+{
+"name": "AirArmada.zip",
+"size": 3220929,
+"digest": "sha256:cdd0482c6aa7477e1ac3ac873e7ef77866b014c9a407667fc76d11c4e59ac8fc",
+"from": "conteudo-stages"
+},
+{
+"name": "AirBase.zip",
+"size": 7892093,
+"digest": "sha256:a6f9c607ff5e78e74a916fcc8c9e3f514d5fe693af3e9855893b32bdfc4c61f9",
+"from": "conteudo-stages"
+},
+{
+"name": "Alabasta_Castle.zip",
+"size": 3179133,
+"digest": "sha256:1afe713dcb156daa920d761d371904d9411e7948d463943585fa9007ee657593",
+"from": "conteudo-stages"
+},
+{
+"name": "Alpz_Dohsaki.zip",
+"size": 2531223,
+"digest": "sha256:26800efb1c9e09d54df8731a0de0b56d8a6563d472f13ab4e894882df18582c9",
+"from": "conteudo-stages"
+},
+{
+"name": "AmegakureCity.zip",
+"size": 6042416,
+"digest": "sha256:c792659ce6d9b80d75707928fcf1e69f4383c18d6556e11289dc53bcda0da64c",
+"from": "conteudo-stages"
+},
+{
+"name": "Antarctica2022.zip",
+"size": 4177752,
+"digest": "sha256:337285fb398b52f6cfd569d644e3301dabd5148f5d79b013df96d9ce72e9cc96",
+"from": "conteudo-stages"
+},
+{
+"name": "ArcanaRuins.zip",
+"size": 6273748,
+"digest": "sha256:798c00fc88e0f237ef8441c1c653f14ea7347271b910c1e38f4a5f2c66bbe45f",
+"from": "conteudo-stages"
+},
+{
+"name": "Artic.zip",
+"size": 3377124,
+"digest": "sha256:99c38e1ca694228622173432d8f1d87a8ac2d8e35ccc6a6bf0a4c0bce4ee8921",
+"from": "conteudo-stages"
+},
+{
+"name": "ArtificialEden.zip",
+"size": 5924506,
+"digest": "sha256:858eebcd3ab0d9cafc15e7754aeb394739f14ab739768164d11280e16094f256",
+"from": "conteudo-stages"
+},
+{
+"name": "ar_tonelico_tower.zip",
+"size": 37522399,
+"digest": "sha256:dac8a487204525785f36d93edc17f7877cb8f7d67ca39543128842e41874dc3e",
+"from": "conteudo-stages"
+},
+{
+"name": "ayutaya-blue2014.zip",
+"size": 1827812,
+"digest": "sha256:ee3e6aa9dfec27c892e0b6ea9ed3012358e02e1e7c95e12b8b58ad9df79fc991",
+"from": "conteudo-stages"
+},
+{
+"name": "ayutaya2014.zip",
+"size": 2476146,
+"digest": "sha256:89c590f14f89ad6b42819fb603bf3efe7c81b7db7b32f5de7fa2d2c116bffd73",
+"from": "conteudo-stages"
+},
+{
+"name": "BambooForest.zip",
+"size": 2639565,
+"digest": "sha256:b308b4f726adb3376c1ac93fcc1c826f8de93a6f8a2190e8adc6a4f3592feefc",
+"from": "conteudo-stages"
+},
+{
+"name": "BardockShip.zip",
+"size": 6159081,
+"digest": "sha256:5df2050a0751d70d8ff79b263914c21a242c877b7b76fe9a110d77b48dcb0292",
+"from": "conteudo-stages"
+},
+{
+"name": "Bay-Night.zip",
+"size": 6485281,
+"digest": "sha256:d5ec63d4ef4f2ea5d59b1254a4173e56757e06eac862e3638458bbc424de5315",
+"from": "conteudo-stages"
+},
+{
+"name": "Bay.zip",
+"size": 6477688,
+"digest": "sha256:f769f2431e043bc1ef8888522c2aa16497af69ccc4c4ff2a0e05909120072a33",
+"from": "conteudo-stages"
+},
+{
+"name": "Beach.zip",
+"size": 1872233,
+"digest": "sha256:4efd4e9b812c38d093f19139fffe2b0bae0d66d8e7a8ff22d02056fadae89d19",
+"from": "conteudo-stages"
+},
+{
+"name": "BlackBox.zip",
+"size": 4457013,
+"digest": "sha256:94c9eeb11ed432bf934e4276f6d9c11790be6dcef8f2d782888bb2a32e0b89ee",
+"from": "conteudo-stages"
+},
+{
+"name": "BlackOmen.zip",
+"size": 7458276,
+"digest": "sha256:a3debf1b6288c7b16bc48daa677e354b3e61ac3ba7b9506408fd63446c1bb365",
+"from": "conteudo-stages"
+},
+{
+"name": "BlazingHideout.zip",
+"size": 908069,
+"digest": "sha256:72585eac3a7c97f78d61c2e4dce2ad8fb76b4a3856158e64713244ae45812c3f",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_-_Forest_1_1.zip",
+"size": 43719205,
+"digest": "sha256:5007ad8c9649f90c8430e5fc1fe0071c7400f9646f4383d5ecb352100719df78",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_-_Training_Bankai_1_1.zip",
+"size": 3015874,
+"digest": "sha256:e5283b9b3c9ac2180ed53e21d18eb96d2e5b0b8989a8fddcaeda7771f5ee63d4",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_AnotherStreet1_1.zip",
+"size": 4692817,
+"digest": "sha256:199cae7d812f793bf449bf2a3469db00a364b5438d994b31ad9fef83083b214b",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_Bossstage1_1.zip",
+"size": 7371646,
+"digest": "sha256:04ac57576880c878e83f0aa8f9b9f78fd2f008393a90249a82a51a4c77db6be2",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_KarakuraTown1_1.zip",
+"size": 5649238,
+"digest": "sha256:6a4b05ce227b7adc678db7441997614f6e359bfdaf9b211b278aaa6a24b81a84",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_RenjiStage1_1.zip",
+"size": 3481996,
+"digest": "sha256:90d203dd52918ac7ba828b2dad31fa0c32b8d94d02e2f707125d91725c25d46e",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_Rukongai1_1.zip",
+"size": 695597,
+"digest": "sha256:b162103e65966ccf3bd37b74c131c6fed33ae5bb9a3edfd7899756798325395e",
+"from": "conteudo-stages"
+},
+{
+"name": "bmdam.zip",
+"size": 4315324,
+"digest": "sha256:174aa38c317291e6fc41a1a91c904cc32b2d882ffb6bbc85ede221204125f7d4",
+"from": "conteudo-stages"
+},
+{
+"name": "BoatVillage.zip",
+"size": 2402177,
+"digest": "sha256:0def5ad2c51d4491408a2d93a46e22fc8956cb4adb21a3680eb0f4d8e42c2033",
+"from": "conteudo-stages"
+},
+{
+"name": "C4_-_Harvest_Yard.zip",
+"size": 2773216,
+"digest": "sha256:4605c6940dc0a31606672e8f6fdcc1bfef5560160b88eb34ac291319db06d24f",
+"from": "conteudo-stages"
+},
+{
+"name": "C4_Waterfall_2.zip",
+"size": 659979,
+"digest": "sha256:bd036b6bbc5ffe32e05bb7287acf7b4f55442891c88233e7c5e2e61ed7a55847",
+"from": "conteudo-stages"
+},
+{
+"name": "Caravan.zip",
+"size": 1169831,
+"digest": "sha256:8d602b044740cffb0db39a8b771057d3d892f23ac9bd46524865982e503bc32d",
+"from": "conteudo-stages"
+},
+{
+"name": "CasinoNight_1_1.zip",
+"size": 4629041,
+"digest": "sha256:1bff4062b7c14a93585a5e1ee9f11d8b8e0156dd956d0e91b9a26071d08a6a45",
+"from": "conteudo-stages"
+},
+{
+"name": "Castle2014.zip",
+"size": 9494977,
+"digest": "sha256:69f08d814ec2e602d5cefd271e6a2613deb17cf1896358143ab0d082e7d7a5af",
+"from": "conteudo-stages"
+},
+{
+"name": "CherryBlossom.zip",
+"size": 5777569,
+"digest": "sha256:f1aff26859fd8075c8e6d54ef4e100c0b8ca90dbd2abda1c88f0062e00af03e9",
+"from": "conteudo-stages"
+},
+{
+"name": "CherryTree.zip",
+"size": 3261858,
+"digest": "sha256:397822f2ce225b7640306976c90d37792070b2ea053bf4a42a2a653ce135881f",
+"from": "conteudo-stages"
+},
+{
+"name": "ChikaraTournament.zip",
+"size": 5858586,
+"digest": "sha256:e6c2666a749e696152466526cd0e99392240b84d7314d8ae21203e45111059f9",
+"from": "conteudo-stages"
+},
+{
+"name": "ChikaraTournamentII.zip",
+"size": 10701327,
+"digest": "sha256:c79a1b520c3b908122c76c893e7210c1abb78cbe384851ff29a32e8c16b73a50",
+"from": "conteudo-stages"
+},
+{
+"name": "CityStreet-Night.zip",
+"size": 3454178,
+"digest": "sha256:90f022ef9c85c0620324f021a698c8a5c1a18086cbbf898cc59e576a049c5ffa",
+"from": "conteudo-stages"
+},
+{
+"name": "CityStreet.zip",
+"size": 4420946,
+"digest": "sha256:860dfbb05b3c57f9da070366b7ea3c485bb2a13c5dc691fcb96267bee7875ad2",
+"from": "conteudo-stages"
+},
+{
+"name": "Cloud.zip",
+"size": 1989357,
+"digest": "sha256:654eea8851e9d7bf6f8bcfb358637399ebbd2488783011f827f6d532d8a2dc73",
+"from": "conteudo-stages"
+},
+{
+"name": "crono.zip",
+"size": 3726939,
+"digest": "sha256:f1af2596348341e7b2791b6179609f86172f21569b7b83eb0574df58d1d34f61",
+"from": "conteudo-stages"
+},
+{
+"name": "CVHoD_-_SCLC.zip",
+"size": 6120623,
+"digest": "sha256:61e244b908726e8920146bfaa040806959319af13745ab850b3aafb29cc6f62d",
+"from": "conteudo-stages"
+},
+{
+"name": "CVSotN_-_CastleKeep.zip",
+"size": 1411851,
+"digest": "sha256:a40e98561c30a737b5202801979af1c67e13fa31b81f6c622a6c54804ef7eba9",
+"from": "conteudo-stages"
+},
+{
+"name": "CVSotN_-_Granfalloon.zip",
+"size": 2734246,
+"digest": "sha256:13065ec6add61fd7bea09f6527c50bad118483c02afba1cd3e102647ce09d462",
+"from": "conteudo-stages"
+},
+{
+"name": "CVSotN_-_Olrox.zip",
+"size": 2143932,
+"digest": "sha256:f6cf74542589bfb58049a5a3c07e2c17ae447d243f1fa501276fcbac27ccfbf5",
+"from": "conteudo-stages"
+},
+{
+"name": "CVSotN_-_OQ_Hallway.zip",
+"size": 5896875,
+"digest": "sha256:a80d07496425d99c9e377d222af1bc72087b8aaa0964ca91faa650d497e3bc13",
+"from": "conteudo-stages"
+},
+{
+"name": "DarkQuarter.zip",
+"size": 4199132,
+"digest": "sha256:831631eb387e234d73acf297ca3b490fb857a32aa5851194f57199a7c46dcfa5",
+"from": "conteudo-stages"
+},
+{
+"name": "dated2014.zip",
+"size": 1563012,
+"digest": "sha256:2eba51099fc4827e6c0c480cf8771c2226b97301e8a9acafaa2a6d78141914d8",
+"from": "conteudo-stages"
+},
+{
+"name": "Dave_s_City.zip",
+"size": 5812002,
+"digest": "sha256:55eedec3b1cfc1a7a57c9ef7e2efe679c39bd9b828ba318d49a078443f1ba43b",
+"from": "conteudo-stages"
+},
+{
+"name": "DBCV_Fantasy_ruins.zip",
+"size": 15827497,
+"digest": "sha256:aceedd12f88d30c692dcaa7d087102f443c881dfdda2630a9488d2619d0bbfb7",
+"from": "conteudo-stages"
+},
+{
+"name": "DD3_China.zip",
+"size": 1472199,
+"digest": "sha256:016ef6a23ad800735b61b645e7faadd2397fcc16f2270bfa4303a6e695005fb5",
+"from": "conteudo-stages"
+},
+{
+"name": "DD4_Metro_Hotel.zip",
+"size": 4585859,
+"digest": "sha256:822c59ae57d813adddccf48df7067e937996fb78a825e0998dea0281b3ae96e3",
+"from": "conteudo-stages"
+},
+{
+"name": "Deltarune.zip",
+"size": 9206740,
+"digest": "sha256:2463b9ab01ac8453d28417a2415d4f7910c38213b1c75542955a9592d9e4a993",
+"from": "conteudo-stages"
+},
+{
+"name": "Demon_Continent.zip",
+"size": 9961358,
+"digest": "sha256:2807f17105f03e125b03a5285146ebe32249fb026a28538a23aa982c7a8f5266",
+"from": "conteudo-stages"
+},
+{
+"name": "DesertDimension.zip",
+"size": 6010502,
+"digest": "sha256:37671df405493d890a766a7303d80361195ded2701146da10da54b40b6a04271",
+"from": "conteudo-stages"
+},
+{
+"name": "DesertMountain.zip",
+"size": 2127229,
+"digest": "sha256:b7646bb330fac3d90fcc5d1f24574ba89451cd36138f1786f60a4ec2f89841dd",
+"from": "conteudo-stages"
+},
+{
+"name": "DestroyedCity.zip",
+"size": 1803514,
+"digest": "sha256:396c2a25e1d4cfe807eaae32640a5dcd7c509cbee8d34226fcf6ce1b7caded2a",
+"from": "conteudo-stages"
+},
+{
+"name": "Drylands_Of_The_Desert.zip",
+"size": 9175067,
+"digest": "sha256:ba99f49ead4179ca9c1e27a3e2675f0a37f48264c4ea72d3fcaa730441e28a1d",
+"from": "conteudo-stages"
+},
+{
+"name": "DungeonBoss.zip",
+"size": 2154575,
+"digest": "sha256:48c268a0556059c0a9e397958c83ea4f1a8993111a7e332d6be2f2249a701ef3",
+"from": "conteudo-stages"
+},
+{
+"name": "DvD_Childs_March.zip",
+"size": 8635051,
+"digest": "sha256:f9404fa1d40038e53e0b4aa030e7bde993af68821ed41b565d6d8a47a1a3b3c5",
+"from": "conteudo-stages"
+},
+{
+"name": "DvD_Violence_District.zip",
+"size": 6845580,
+"digest": "sha256:2954bc50afc11a5e084e684cd75bf4217f066ef1ce83ded20b62daca049487e2",
+"from": "conteudo-stages"
+},
+{
+"name": "Egypt.zip",
+"size": 9610076,
+"digest": "sha256:7c8c0d0e476ce368b60e9c8d3dae0274d40698e3fbf56001956c5212189e170c",
+"from": "conteudo-stages"
+},
+{
+"name": "Esperanto.zip",
+"size": 3815919,
+"digest": "sha256:9338b54f378cffd8afdfa45b6854f0b8f1f629bc410d201553450179f2c459c0",
+"from": "conteudo-stages"
+},
+{
+"name": "EvacuateRedux.zip",
+"size": 20069771,
+"digest": "sha256:05fd301a6c71c32ddc5f832a5c902a163c8c79e0c8696569169819ff634bb103",
+"from": "conteudo-stages"
+},
+{
+"name": "Ex_Protolexas_Hemisphere.zip",
+"size": 15761580,
+"digest": "sha256:5b9469f54fda2e42efcec440e138efb8ad88a09da3392c43f08ed7a5415dc63a",
+"from": "conteudo-stages"
+},
+{
+"name": "FightBar.zip",
+"size": 2719707,
+"digest": "sha256:25767a9cd1df833a932ca76ee0ade647b6c2b766659e3cb9948e411191707ed1",
+"from": "conteudo-stages"
+},
+{
+"name": "Final_Valley_upper.zip",
+"size": 22541444,
+"digest": "sha256:1a72465a54714340044627c6b0538b3f7fa96a5afd1df4836f40c3a021335685",
+"from": "conteudo-stages"
+},
+{
+"name": "FireCapital.zip",
+"size": 2729585,
+"digest": "sha256:137a4dbb71a4c17c69de6c850ae4cc709ec5fee0d04ec7cfc41b875997ccfefb",
+"from": "conteudo-stages"
+},
+{
+"name": "Fire_Emblem_Heroes-Askr_Book_V-Gate_720.zip",
+"size": 2652375,
+"digest": "sha256:6ece33c8e718bcaee20cdc2a1d7445bfc96dba2826f4b746cf2441c0f51ff05e",
+"from": "conteudo-stages"
+},
+{
+"name": "Fire_Emblem_Heroes-Dokkalfheimr_Forest_720.zip",
+"size": 6808895,
+"digest": "sha256:6a22803df5de803e125bcbd9be88e36abcb64917ba811fe72fd39c67be50ba69",
+"from": "conteudo-stages"
+},
+{
+"name": "Fire_Emblem_Heroes-Jugdral_Forest_720.zip",
+"size": 9654664,
+"digest": "sha256:1e5b167c59e96c20c25498309c815cfd0b15c41f62ea77dd0f7d455b01b633c3",
+"from": "conteudo-stages"
+},
+{
+"name": "Fire_Emblem_Heroes-Valla_720.zip",
+"size": 7174385,
+"digest": "sha256:e791e1367f776a7617c3b4dfcf86ee77e48a5ac8b09b6c86e681a62c824874d8",
+"from": "conteudo-stages"
+},
+{
+"name": "ForestFloor.zip",
+"size": 1097429,
+"digest": "sha256:dac5d2b494a3115441d432c9b94c348aa7d41de806228938ca19414689b9e470",
+"from": "conteudo-stages"
+},
+{
+"name": "Forest_of_Dead_Trees.zip",
+"size": 7254133,
+"digest": "sha256:bc067d746b63a31abcba30932390edc2556b3a356d7e1117be32b9ea79341808",
+"from": "conteudo-stages"
+},
+{
+"name": "FrozenFortress.zip",
+"size": 1300588,
+"digest": "sha256:8382b19e1c1e9227abec6fdd58dadccc0a785a9634b901460f3614d3b63d50f5",
+"from": "conteudo-stages"
+},
+{
+"name": "FutureMUGENArena_1_1Zoom.zip",
+"size": 5379376,
+"digest": "sha256:2f965f2ae8ce14723a37b40975aee6f32fed336edfc898951eceac65c4fedc44",
+"from": "conteudo-stages"
+},
+{
+"name": "Galaxy.zip",
+"size": 4360423,
+"digest": "sha256:d8d5cb0f7cba0973d3dd8f6d6833b793d405e34c320d49665462e51a7314e4c1",
+"from": "conteudo-stages"
+},
+{
+"name": "ganga2014.zip",
+"size": 7369541,
+"digest": "sha256:737eef3279bb35ef635137bd7d9283d4424271ca3b9685544b4eca99ae141b03",
+"from": "conteudo-stages"
+},
+{
+"name": "gaou2.zip",
+"size": 3252658,
+"digest": "sha256:92570db83825364bf035e93399885bc5e5ead5bee4b17ce76fda8baafb0cbebd",
+"from": "conteudo-stages"
+},
+{
+"name": "GeeseTower.zip",
+"size": 2056291,
+"digest": "sha256:6bfa28d3e11771e1374994c006ca04b94f4e57c142ab84137639f01c78672c5d",
+"from": "conteudo-stages"
+},
+{
+"name": "Getter_Robo_Arc.zip",
+"size": 5029560,
+"digest": "sha256:51029131cb1d779aa734afc05e9c0e7de1ef72c4f8768ad35e95ec429c04e297",
+"from": "conteudo-stages"
+},
+{
+"name": "GokuVsGohan.zip",
+"size": 5267713,
+"digest": "sha256:06d2fd0a8e8e7f856ea32080b5620fdb0f1ada1196f1e9545fc43e39260c8331",
+"from": "conteudo-stages"
+},
+{
+"name": "GoldenPlain.zip",
+"size": 1254325,
+"digest": "sha256:c8773d2bb170ba89b7c131c56cd8f99f65c79feec19e271af1d08ee36acf0efc",
+"from": "conteudo-stages"
+},
+{
+"name": "greenhillexe.zip",
+"size": 8989277,
+"digest": "sha256:84054ea6ccffd69449c1699dc7aff610cbb82b19c9aa515b04f535ab3778b452",
+"from": "conteudo-stages"
+},
+{
+"name": "GroveForest.zip",
+"size": 3223994,
+"digest": "sha256:542a8826e2e2da6bcb8e918a0d5d74f68259eeaf89d38d23abeb780a08417386",
+"from": "conteudo-stages"
+},
+{
+"name": "hawk2014.zip",
+"size": 7471445,
+"digest": "sha256:7b86b51c1443453f08877a184e22cfaa4df6366975758f5fbe8beea8aad7aacd",
+"from": "conteudo-stages"
+},
+{
+"name": "hdbztenka2.zip",
+"size": 92334,
+"digest": "sha256:509d9907404b34ae1caf6d6dd40cd2a113e0da617b6c4e5fdf9f79476b58d4bc",
+"from": "conteudo-stages"
+},
+{
+"name": "hdbztenka3.zip",
+"size": 90707,
+"digest": "sha256:31608a0592bfb395fd668b821e70a1eed2db2205381deb75b11285502410ce23",
+"from": "conteudo-stages"
+},
+{
+"name": "hdbz_tenka_announcer.zip",
+"size": 5399589,
+"digest": "sha256:10aa45e3ed37816c9efca7073f350cb11d9269c3fa6c31231a2645b44fd57d17",
+"from": "conteudo-stages"
+},
+{
+"name": "HerculeCity.zip",
+"size": 2392499,
+"digest": "sha256:a43372584981dc08101be8436384709b492acbb9e02103740bac6134ef0f0574",
+"from": "conteudo-stages"
+},
+{
+"name": "HighBuilding.zip",
+"size": 8778203,
+"digest": "sha256:95ef5572ed9638d18a31b8d1278df047b1b7b77a0500cb8a51020bf543d46483",
+"from": "conteudo-stages"
+},
+{
+"name": "home2014.zip",
+"size": 4439742,
+"digest": "sha256:a73d4f420aaf4ec5884d614c0daa8835a20419f683b931ef917c229258de18cd",
+"from": "conteudo-stages"
+},
+{
+"name": "Hope.zip",
+"size": 6411250,
+"digest": "sha256:6687769d3e24c60df592678e7e02fdc38d6a2752ca7e3ab96f3e613870a9e420",
+"from": "conteudo-stages"
+},
+{
+"name": "HunterXHunter.zip",
+"size": 2328694,
+"digest": "sha256:741c254fb2215e9e533b7de59f0e096fc70434b371688e6e9467294287af4a5e",
+"from": "conteudo-stages"
+},
+{
+"name": "HXH_York1_1.zip",
+"size": 6925327,
+"digest": "sha256:2b53d530fece2448faeefe07630448062e1bf661a9e6d415981cd45c24cac324",
+"from": "conteudo-stages"
+},
+{
+"name": "HyruleField.zip",
+"size": 5249833,
+"digest": "sha256:aafbe6c551dd0224868ed4ac5d350858116d9680fe495d29d4c8e714079c4442",
+"from": "conteudo-stages"
+},
+{
+"name": "InnerWorld.zip",
+"size": 4301708,
+"digest": "sha256:1c112d36a56fca5ed7aec67267a0335518ddc7f80b962af8c724b99c3953afd1",
+"from": "conteudo-stages"
+},
+{
+"name": "InTheCity.zip",
+"size": 9624909,
+"digest": "sha256:dd82eb5c713c8ed01735c62fc2f91d4eef47efdb0cdd68b1364f87d835f89f42",
+"from": "conteudo-stages"
+},
+{
+"name": "iwashi2014.zip",
+"size": 4459617,
+"digest": "sha256:9764379c559585efb4a5aa9d5a9eb2b588bab78e0787b664360cd257afe8c858",
+"from": "conteudo-stages"
+},
+{
+"name": "jet-night2014.zip",
+"size": 6479629,
+"digest": "sha256:5343b464b4490859854e996b310b11753fdacbcb4577413fb02e545b3a6971f6",
+"from": "conteudo-stages"
+},
+{
+"name": "jet2014.zip",
+"size": 9081677,
+"digest": "sha256:4728329c3260e693f0a9c6a9b893e50fbcf2e2ff745dd6ac5cd186b2a24c630b",
+"from": "conteudo-stages"
+},
+{
+"name": "Julesvale.zip",
+"size": 1219129,
+"digest": "sha256:9ae01e7714450542a28e10c83bf85023b13d9062fcb8a08457967a333481f6da",
+"from": "conteudo-stages"
+},
+{
+"name": "JungleForest.zip",
+"size": 2442913,
+"digest": "sha256:65580240eae3fd0fc8378237a3a867478508dcd88e61db17537eb47828e6ea00",
+"from": "conteudo-stages"
+},
+{
+"name": "JUSTournament.zip",
+"size": 9446978,
+"digest": "sha256:02f835498fb1979fa57b0b4815f68a4b277faa32c8a63f58a66b9319167baa57",
+"from": "conteudo-stages"
+},
+{
+"name": "JUSTraining.zip",
+"size": 2532995,
+"digest": "sha256:e8fa2f3c824132708c34b47ee2db3fc381480e88b06967e3cc4ef8b68576f39a",
+"from": "conteudo-stages"
+},
+{
+"name": "JUS_PlantZone.zip",
+"size": 4602135,
+"digest": "sha256:823b3d26f1b0948f4b70226d256e7c79b348728ecfbb6e9cb8964d5422393678",
+"from": "conteudo-stages"
+},
+{
+"name": "K15_Thermal_Base_1_1.zip",
+"size": 3780603,
+"digest": "sha256:3885aa5f2ef7cf283c24d7d12520701596d489bc655ea853b6ed156ebf692953",
+"from": "conteudo-stages"
+},
+{
+"name": "KaedeTree.zip",
+"size": 2407044,
+"digest": "sha256:9e0d1c6a7946562ca1c1e9c573dbfe86bbbc26c60e9b75117db66f0230d63bb5",
+"from": "conteudo-stages"
+},
+{
+"name": "KaioPlanet.zip",
+"size": 6108034,
+"digest": "sha256:c2d5e3715c3afd11abc4ac35702f8af5ee35b9e69987c2c71eb19dc10200334b",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Beach.zip",
+"size": 10302302,
+"digest": "sha256:d3e2f5a39bc7474c4e860577153c1b9fc3f4c1543454e57da13bf8736e229eb4",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Famme.zip",
+"size": 7711017,
+"digest": "sha256:729ed532763f2eb97857f8c405a6593c1fda6a338c31e4d58d3b29f713488522",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Gai.zip",
+"size": 4863572,
+"digest": "sha256:053e70c0eeca150e6140e9fb6f92e9cdd83f3364ac8f5bb24143a4db3c1d27ca",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Ouja.zip",
+"size": 6077291,
+"digest": "sha256:d099568aaaf688cd1dcf40ec0d8c668bdb00eace31b0c9575f75bd4c63b1015e",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Raia.zip",
+"size": 4266060,
+"digest": "sha256:af72659cc459720a19c5f42a62e28a43b9aa3add325a4c64c538568e0f2e4efb",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Ryuki.zip",
+"size": 6317747,
+"digest": "sha256:214a5b7b612e82d0dd0bb2f3256338ad86e8f3870a15eb95582c1a379c665e3e",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Verde.zip",
+"size": 4627502,
+"digest": "sha256:753b0e525402b58b0ea832960067596a7159716f61d722e21f6f89047a2c2117",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Verde2.zip",
+"size": 4614894,
+"digest": "sha256:9c49c9c9c45be03ef9de8d4f89ae17abfe8ac5cecdfa5a1dc7bb00b0ab0a8ee6",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRiders_Zolda.zip",
+"size": 5359150,
+"digest": "sha256:266f60c483865723a3b595171866e0002626d7742581849dfad325b1fe4353f0",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_Growing.zip",
+"size": 6262249,
+"digest": "sha256:a4baec207eee2f5d71d37ff4f8cffbf4387922f08741f431962a43cc588b84ca",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_Me-Garima-Ba.zip",
+"size": 5109675,
+"digest": "sha256:458b65c7e34054dc19d9dcbd2c1141aa68e90af5eb71cfd95b14a0fd53fcd832",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_MeBadijisu.zip",
+"size": 7376571,
+"digest": "sha256:7b5279777e52978245dace2fc2043296dde2365e9f5ca1dea4810597ce5be521",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_MeBiranGi.zip",
+"size": 6003164,
+"digest": "sha256:e72c601c42c886a6082861e6781b925313c437c0acde99519f2ecf422b9a7807",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_MeGarumeRe.zip",
+"size": 6034591,
+"digest": "sha256:fbbe8a9d6a7945c0a3ff594c544bf54a369fae6d71e21c483c4b38287e7b0aa7",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_MeGiigaGi.zip",
+"size": 4175642,
+"digest": "sha256:0e67470d59dc642c7da312ac10e6a3379ddab97549dec963674f98d4347b7ebd",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_MightForm.zip",
+"size": 6301049,
+"digest": "sha256:31dc8c15531cad309124d125158559aeec6a365420c151cd35a303657f5ce943",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_Titan.zip",
+"size": 2225933,
+"digest": "sha256:b6a00e6fb68d2f790463253b4eda1e0d3c5c47ba4ff21f789b86c0e719ce03f4",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_ZuBadzuBa.zip",
+"size": 6000659,
+"digest": "sha256:f16c16ecda8c7d56dc339b8e9f521b63d0b8bf0078d77563883587366811c342",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_ZuGoomaGu.zip",
+"size": 4214602,
+"digest": "sha256:1d1da2b0449f5287216e68286cbd9c7774b1297397b1533f4ff763a30ec88842",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_ZuGumunBa.zip",
+"size": 6008681,
+"digest": "sha256:2717d8c2e0fbe491d5ebaeb61367ef0ef636f70b02ee6d2a372d8bb03c39337c",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_ZuMebioDa.zip",
+"size": 4214947,
+"digest": "sha256:65a757914f7f087888a0c8461417eb3e480a20d5f1c9378a597e5c26508b21c2",
+"from": "conteudo-stages"
+},
+{
+"name": "KamenRider_ZuZainDa.zip",
+"size": 4226566,
+"digest": "sha256:5bb7dbb38367b4d2cbb3aaa4ada3c38e292e9fc03d7d26ac8674d2a1809083c5",
+"from": "conteudo-stages"
+},
+{
+"name": "KARASU_STAGE.zip",
+"size": 680868,
+"digest": "sha256:7309871f9aa8c4d59030c1d4a94cffb9bfadb2b90fcfd892d530eb64c39f3b30",
+"from": "conteudo-stages"
+},
+{
+"name": "kfm.zip",
+"size": 105863,
+"digest": "sha256:7353133fc5896683297bf1b2b41ffff8a79e84d63805f9c6d2bd828b56ac1e47",
+"from": "conteudo-stages"
+},
+{
+"name": "KingCrimsomMansion.zip",
+"size": 2527825,
+"digest": "sha256:f2312df7d36d00ce68b56eaf1b29509d2997e9ad6099de448876a0de6c86eccb",
+"from": "conteudo-stages"
+},
+{
+"name": "KingOfGames.zip",
+"size": 2943733,
+"digest": "sha256:016c369fad29ada3a00ace7b62abc2a36f68ff575381392a1a42d47d24827d48",
+"from": "conteudo-stages"
+},
+{
+"name": "Kiri-Blue.zip",
+"size": 7878648,
+"digest": "sha256:ae53008a0da07205f026ab449549b766d0df5137e4539e2bf9fc38381db648d7",
+"from": "conteudo-stages"
+},
+{
+"name": "Kiri.zip",
+"size": 7878675,
+"digest": "sha256:b00de5879f2504e41783569698826322d4225a829c2660e7908e3d9d462ee2d5",
+"from": "conteudo-stages"
+},
+{
+"name": "KOF96_Stadium.zip",
+"size": 5653744,
+"digest": "sha256:bba89544c745641c08cc6c2efaa20281e09ea7e06a56cb29397ee8a462a74014",
+"from": "conteudo-stages"
+},
+{
+"name": "KOFXIII_Japan_wide.zip",
+"size": 14706131,
+"digest": "sha256:b4d500cf9b87ba40c9af36e95e80260615d79dc2aa50cc2c9218324afaa6fc61",
+"from": "conteudo-stages"
+},
+{
+"name": "KoreaMarket2014.zip",
+"size": 7962273,
+"digest": "sha256:34afc09efdbfecb16de72bac6c870930b7e1b6be00389738f461a09e52e1d4c0",
+"from": "conteudo-stages"
+},
+{
+"name": "KoreanDocks.zip",
+"size": 5481847,
+"digest": "sha256:5cfb413b8c4363da7f5fba02b0fd14faa32a0ad11e0ecd3f9201d8b1399e3571",
+"from": "conteudo-stages"
+},
+{
+"name": "KyuuKyuu.zip",
+"size": 1711525,
+"digest": "sha256:1223b4e37821d4f5574c5073e2ad95e3695d6c2b1c5195876cf9b73a836d0f16",
+"from": "conteudo-stages"
+},
+{
+"name": "LastCorridor.zip",
+"size": 6064566,
+"digest": "sha256:fa0b1632ee2380314ccea85ed7a0210be5ee8fafc774635a6f12f1919b64ba3b",
+"from": "conteudo-stages"
+},
+{
+"name": "LavaDimension.zip",
+"size": 6124020,
+"digest": "sha256:16d205ce013e1e0f481ebcfb41787462f6bd697f8d0b64feec90e1db314a11ef",
+"from": "conteudo-stages"
+},
+{
+"name": "link.zip",
+"size": 3042196,
+"digest": "sha256:9ac53d4bf4409bcfe1e64d3a7c74dbb3eb673516b106eb59ae00697f9ce6cfe2",
+"from": "conteudo-stages"
+},
+{
+"name": "Lotus-Morning.zip",
+"size": 5165203,
+"digest": "sha256:f5e1a02fe9ef0c54a0890e154f3499da3b204d34b6c9891017e3bd0d5029ee60",
+"from": "conteudo-stages"
+},
+{
+"name": "Lotus.zip",
+"size": 5165280,
+"digest": "sha256:b2a595971186ec16d577f83f11be7d569c698f68002d5c51e47b6a41a868ae98",
+"from": "conteudo-stages"
+},
+{
+"name": "Margatroid_Hakurei_Shrine_16_9.zip",
+"size": 10577911,
+"digest": "sha256:4bb6ab0fe74a677700ea55947d5326072839978ac261f7d307e6474b46377d95",
+"from": "conteudo-stages"
+},
+{
+"name": "MBTL_Moonlit_Altar_TWS.zip",
+"size": 12108063,
+"digest": "sha256:5ebdacc76d14fc2af5735c0dab4675902f6eb66371d717c22fe6f222abb430e8",
+"from": "conteudo-stages"
+},
+{
+"name": "Meadows2014.zip",
+"size": 8173280,
+"digest": "sha256:e25c1d5977d4337a85a46a5f910ca27b07b0cb7147a6525a58ac729c65059acc",
+"from": "conteudo-stages"
+},
+{
+"name": "MerchantPort.zip",
+"size": 870215,
+"digest": "sha256:364a17e8b468a23170174e683b6ff3be5f52d016dfb658d44772520a7729a6ac",
+"from": "conteudo-stages"
+},
+{
+"name": "MidnightPark.zip",
+"size": 6688944,
+"digest": "sha256:0e3cd4206f0dc09f6ae4dddff53fb1e08494464f9b697504de841063dc7c46e0",
+"from": "conteudo-stages"
+},
+{
+"name": "MidnightSkyline.zip",
+"size": 8400094,
+"digest": "sha256:58572f9d0f95b1ebb4554cc3e0bd8e12a3bcce0a21efe301464dd40cc2a285a2",
+"from": "conteudo-stages"
+},
+{
+"name": "Midnight_Gazing_Of_The_City_III.zip",
+"size": 7248650,
+"digest": "sha256:9763265fd995db901a11d697a3dab32e80ed9a1fe9e9b731e4c3cdb83657c3f2",
+"from": "conteudo-stages"
+},
+{
+"name": "MMX6-WeaponCenter.zip",
+"size": 5256887,
+"digest": "sha256:1ab583339b384ae1d1d327da2aeeb59d41c5132a66b65a7f889bfbe10f181ccd",
+"from": "conteudo-stages"
+},
+{
+"name": "MMZX_-_Another_Area_D.zip",
+"size": 2041563,
+"digest": "sha256:b794ed5cabd4e8bcb559d20dccfcba9d683fa5f8e525279ed34ae2fa06d9a03c",
+"from": "conteudo-stages"
+},
+{
+"name": "MoonCell.zip",
+"size": 6198425,
+"digest": "sha256:57a80924420737f8f0696d6f029972d76bb85038b0a42be0054b0cce02fb7f63",
+"from": "conteudo-stages"
+},
+{
+"name": "Mount-Night.zip",
+"size": 10871381,
+"digest": "sha256:b146e61bd75f13fa571f02418a51edfd83e55f492013bb8585e9bb3c95581e9e",
+"from": "conteudo-stages"
+},
+{
+"name": "Mount.zip",
+"size": 7351441,
+"digest": "sha256:ef36ccd7f97efed451e04f1f0e52d5ec3714f662555632e300be9fc158556076",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Abandoned-Ship.zip",
+"size": 5842533,
+"digest": "sha256:2836dabd15413348ad87afd2313b73a42b132aa675ca327e0e687cf33674055b",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Ahran-1Zoom.zip",
+"size": 3071721,
+"digest": "sha256:feab3951fe751c0b347bff4b6ab6bcb299aad97e537aca77a8bf5dc68f57cdca",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Akemi-Stage.zip",
+"size": 37267237,
+"digest": "sha256:dc61b9630974bc1b47a73de7a8e2ee31e93fa9e3959111466ca4e0596553bf4c",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Altar-of-the-ExileZoom.zip",
+"size": 9059222,
+"digest": "sha256:1c80e8dc7e50583052f87d7a524630562a78b3979c5add56cf752a219fd68b1d",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Ancient-Monuments.zip",
+"size": 9199527,
+"digest": "sha256:c397f60222fda17ca3a07fe41af6ab7bec0b2f94c8aae9ac72dfac66f59276a0",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Antares-ReactorZoom.zip",
+"size": 6148967,
+"digest": "sha256:64bbc2f7a3eda895e16902982cf0f57ee8118249d6a9deb6bfd579b3eb817a5b",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Arena-0048.zip",
+"size": 12893077,
+"digest": "sha256:00fe5ec89a5238cbebf7294491569a704ef4b322e86e6eca30d1c6a99eb4dec6",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Chalice-PlaceZoom.zip",
+"size": 7399571,
+"digest": "sha256:c9f6c657718db9252e28bb5b11b7d2c32769b7a641c66c4c516f65dc99dbb1df",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Citadel.zip",
+"size": 10609943,
+"digest": "sha256:c022730905d052c628e8f90abceefc4176716381f563596c4f5cdf465063b950",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-City-17_SNK_Style_Zoom.zip",
+"size": 5066394,
+"digest": "sha256:13f9847f844c69cf73ec9f3de988964a732bcb0111104f17346d72dc81d5fafa",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-City-4_11Zoom.zip",
+"size": 5290842,
+"digest": "sha256:17a03c91b745527cada95474100a747536b94950f50c1e54ec4a370ff9ae4bb5",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-City-4_11_Rainy_Zoom.zip",
+"size": 6274340,
+"digest": "sha256:3f1c6eedcc23fc3d9bc4d9c0522f51bbdec96162bfc541aa393015e20f640f70",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Construction-SiteZoom.zip",
+"size": 6188848,
+"digest": "sha256:46f16e69ff7a40a86f13703b0fe2e292918fdab0f6ecbc81e7048ffe7986c781",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-CyzaarZoom.zip",
+"size": 12232081,
+"digest": "sha256:9ed3eea82cf6b229e9ead981dd9860fedf478a0af929cc27f9b72c6ff6e30c26",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Disabled-Sector.zip",
+"size": 7008750,
+"digest": "sha256:c4c176d7c80c55e70750b71b07840b5b59d1ce5c2a5a1822fcf596a3f52b2e26",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Dragon-Ken-LairZoom.zip",
+"size": 5247936,
+"digest": "sha256:3961822fa7f796c779922fc150153711cabd5db73e0e248b3baf645169ef4d5b",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-End-of-Days-R.zip",
+"size": 5405495,
+"digest": "sha256:4691e46bf877bb54de30ddd198851872335b99e87946af2f6a723a0c96f071d4",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-End-of-Days.zip",
+"size": 172386,
+"digest": "sha256:970a0671aaf66ef53fc1b014222f8c24df1acb3d8ed503c78be90be7e586fb12",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Ex-stage-2Zoom_SNK_Style.zip",
+"size": 2545424,
+"digest": "sha256:c0e21e90cb86a72faefa5d542ece19a32e0249768ac2da1a9567f3ea9e4e850a",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Fang-Lost-ArenaZoom.zip",
+"size": 12975731,
+"digest": "sha256:1074e6ebac3fc2fa0b323742d6a4c837f44eee40fb31532a6dc340d270d5c508",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Flaming-Flakes.zip",
+"size": 7134276,
+"digest": "sha256:a29b351db048b33b2880ca60115ce9752377ed768ac4e0c797432f43ed51e83e",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Kyo-233-StageZoom.zip",
+"size": 5453611,
+"digest": "sha256:6d63fcc759afd72d0f4633fa0e8eff12f0705fac0d563ff0ce276d295534f299",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Lava-LakeZoom.zip",
+"size": 10150474,
+"digest": "sha256:c7789aa875fa536e68a4582fae450a29d891857c45d3d47f5e17d774195c3544",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Lost-IslandZoom.zip",
+"size": 18489395,
+"digest": "sha256:5fc82d42980692816de656c6f84d9fb9853925fecd3342cf544c3c037753c481",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Midnight-FortressZoom.zip",
+"size": 6178766,
+"digest": "sha256:59d01274476d829b539cc19a926469321691f656c8fb5f8e06dfb914ec2d4388",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-NESTS-Energy-Station.zip",
+"size": 5459865,
+"digest": "sha256:709df3e8e7d94cc8cddc69d5fbd4df4ab7371804866ab203880203abe78d70f4",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-New-Sewer.zip",
+"size": 4810027,
+"digest": "sha256:e2d31fc37b764bb6b99b6bd977883f17e74db0bffd506ea043578c6d28edd449",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Night-Angels-StageZoom.zip",
+"size": 7359797,
+"digest": "sha256:3e1fccc5d5c22c26d4797a6c9b18ec5e2ad3cb31b83f63aff37060071e770b9c",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Raining-NightfallZoom.zip",
+"size": 5983868,
+"digest": "sha256:f5a71535edf884bfa4815d1f3715d374eaa73a0d573e7ceb8398adf539cdfae0",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Razzard-CityZoom.zip",
+"size": 1847782,
+"digest": "sha256:70478c4424622610bc56dfd61b8abdeb9fe3ef2c1658e4086f483a586b371afb",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Rooftop.zip",
+"size": 3406577,
+"digest": "sha256:0cb3f43b0ab44c630febda7ffe8409578fe55b988c97bc4061e34dcf56daa9f6",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Silent-Swamp.zip",
+"size": 7215924,
+"digest": "sha256:28f62cf87cf502100c1b422c5a9afe15e03477cb206f241877a8f3b3d80fd960",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Solaris-ReactorZoom.zip",
+"size": 5830825,
+"digest": "sha256:4724938f135f6471d272bee5dc9106c3f9de849a5d8f93b29c4dd4e6064d3cfe",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-South-GroveZoom.zip",
+"size": 7109422,
+"digest": "sha256:ed0d494a40bf5aed10bfe5ee5d5b2bc3062384263d3049d3d3fd384298a349df",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Space-FogZoom.zip",
+"size": 10113165,
+"digest": "sha256:5d02fec2d73bfb3e04723aec8db1a66f2811aa653096588374fe766d704c5b31",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Station-057Zoom.zip",
+"size": 7054094,
+"digest": "sha256:0b6d88fa74803f196e9cd02e96b42c0b2ebd892342a679aebaed3be346fb98e3",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Warriors-Province_Rainy_Zoom.zip",
+"size": 6257162,
+"digest": "sha256:cf543b178f10d7f6dd3c72e0a83a8e2f07b2f84a188d8b5a0666543441d745d0",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Wasteland-CityZoom.zip",
+"size": 10345626,
+"digest": "sha256:1bf8f8be976b3d98016fbea3e9edfbbe8d33f38ad55f32536bedd7ce5a7164dc",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Yen-Wang-Stage-2.zip",
+"size": 3884877,
+"digest": "sha256:6b866b91ea28461ff454c2d6574cbf65e9cf41991ed77ca711190aaf801833c1",
+"from": "conteudo-stages"
+},
+{
+"name": "MUGEN-Zero-Blood-Lair.zip",
+"size": 6083353,
+"digest": "sha256:67d99cb3a6f1011b3dafafb74a5ccbc58fa6e21992f44b1766194c1612311a88",
+"from": "conteudo-stages"
+},
+{
+"name": "Mushoku_Tensei_2.zip",
+"size": 10149997,
+"digest": "sha256:71cbdf355c31d97701168296c0e3ef406420d20a69e840993f518276df74ab6a",
+"from": "conteudo-stages"
+},
+{
+"name": "Namek.zip",
+"size": 2586648,
+"digest": "sha256:e6557d6587bd2dea27f41a429b3a218d4101852bafa12d4570620b34a80712e1",
+"from": "conteudo-stages"
+},
+{
+"name": "NeoFireCapital.zip",
+"size": 2443469,
+"digest": "sha256:95d2ebf02c3b162e4c1ccffc25dc394314367bc157e7ac8062415fde0a234f03",
+"from": "conteudo-stages"
+},
+{
+"name": "NeoGeoLand.zip",
+"size": 5150444,
+"digest": "sha256:a859f178eeb030b710428063fae208e43149568107d0dd12875cef980983ccf7",
+"from": "conteudo-stages"
+},
+{
+"name": "Nice_Afternoon_In_The_City_V.zip",
+"size": 4766616,
+"digest": "sha256:94f05e19141327e93b251ac2fb735141a103e6d18048b245c95c8346c5e33f6b",
+"from": "conteudo-stages"
+},
+{
+"name": "NightCamp.zip",
+"size": 5168840,
+"digest": "sha256:36f23507aa18d62b45a00b9d449c6599ad2f24e6a5f107c5e1c2fbc5a45a46e8",
+"from": "conteudo-stages"
+},
+{
+"name": "NightCampSnow.zip",
+"size": 5481821,
+"digest": "sha256:33185dae496367d48f3ab4f5f0aecd03ede2be790475b9be5fd8a26b31b9ea51",
+"from": "conteudo-stages"
+},
+{
+"name": "NightCityDestroyed.zip",
+"size": 10657233,
+"digest": "sha256:3d01d3b69d6d2aed653f26599eb49da04caf765704b49fddd9b5c7362bd675f2",
+"from": "conteudo-stages"
+},
+{
+"name": "NightmareTower.zip",
+"size": 1861753,
+"digest": "sha256:be59bd3585a567bb096ca4d5e616e8d69df6b19c7d746d911dd102b9b62c73e7",
+"from": "conteudo-stages"
+},
+{
+"name": "Noah.zip",
+"size": 3854327,
+"digest": "sha256:00be8f212a25f07b42a2462e9be4bc0a7b5c3df6203506f0fd38bcb5c1bdb2c3",
+"from": "conteudo-stages"
+},
+{
+"name": "ObscureRoom.zip",
+"size": 1972529,
+"digest": "sha256:82e298f7ec680714387db41b9dfb459e7c6fa3345456b742122a4b5e5b5b365e",
+"from": "conteudo-stages"
+},
+{
+"name": "OldWestDawn.zip",
+"size": 1980256,
+"digest": "sha256:33207577a9cf6c93e5ac0157baaf027e4dad564bb0a32e68a47863b15b3771be",
+"from": "conteudo-stages"
+},
+{
+"name": "OldWestDay.zip",
+"size": 2215557,
+"digest": "sha256:5e2b5f8d935e4ff8c729326b1216f707ae9a1ace99f9c80e5cce47de4e9088a8",
+"from": "conteudo-stages"
+},
+{
+"name": "OsakaBurning.zip",
+"size": 7828874,
+"digest": "sha256:fbe45fd7e69cd9a3fda194d1a010688f4de4b94fba21c78451a9ed274800e082",
+"from": "conteudo-stages"
+},
+{
+"name": "Parking.zip",
+"size": 4443901,
+"digest": "sha256:867eef7fe44fc71f857ef381a1f3365440fd60ec0ea770041e675f3174ee7ec4",
+"from": "conteudo-stages"
+},
+{
+"name": "Peaceful_Sunset.zip",
+"size": 5633650,
+"digest": "sha256:92c4a7a88436304b2fa4d1ce45142636e6e22dfe084f249cf0600dbe6ab06312",
+"from": "conteudo-stages"
+},
+{
+"name": "Poolside_Battle_Tournament.zip",
+"size": 6587525,
+"digest": "sha256:03a59db03633c3b0d8eac27ab7a4d656e75a156aaecd652011708ca170231d54",
+"from": "conteudo-stages"
+},
+{
+"name": "Powerstation_1_1.zip",
+"size": 2868134,
+"digest": "sha256:0e6cc5d306c9448a789001e0670fbd3a6cd0040e17531cc6f0a98de582b64e43",
+"from": "conteudo-stages"
+},
+{
+"name": "PridemoorKeep.zip",
+"size": 1163436,
+"digest": "sha256:d422ef12f47fb712d51a8b7014bc0881c0e9ad29fd5048fa241c9bc15cf697cc",
+"from": "conteudo-stages"
+},
+{
+"name": "PsyDrive.zip",
+"size": 4896377,
+"digest": "sha256:8fed097aea1ce537f7c457137b1de8e1babb858a837ad153ebd03f1156e29500",
+"from": "conteudo-stages"
+},
+{
+"name": "RedSkull.zip",
+"size": 2302646,
+"digest": "sha256:4f6bdb342063c5535b7eb8cd1fef02e79342e08ad790087d5cda3dc5c5d80fa9",
+"from": "conteudo-stages"
+},
+{
+"name": "Resistance.zip",
+"size": 1347399,
+"digest": "sha256:eab4c40511979a1551c46fed3d20fbe7a11991be6231293898d32090d7ee98b5",
+"from": "conteudo-stages"
+},
+{
+"name": "ReturnOfZero.zip",
+"size": 4321585,
+"digest": "sha256:f8e733e89b89c2022ef5fc1ebcd592bb3fc6395e3c852b88002c831250037b9f",
+"from": "conteudo-stages"
+},
+{
+"name": "Ring-Rain.zip",
+"size": 5275610,
+"digest": "sha256:7cefa481c3a5a29a629208d7cfb51dc406d984061cfc61e533fb54ea2edfd231",
+"from": "conteudo-stages"
+},
+{
+"name": "Ring.zip",
+"size": 5273248,
+"digest": "sha256:aeaf7add2151e972ea3fccc906fca5d1822da30d4a65d79314c8732630e0f8b0",
+"from": "conteudo-stages"
+},
+{
+"name": "RockWall.zip",
+"size": 1771349,
+"digest": "sha256:a91d75a1333ef202a7b105a177db03f64190f44539400016514c12bb340badb0",
+"from": "conteudo-stages"
+},
+{
+"name": "Rooftop.zip",
+"size": 4715959,
+"digest": "sha256:0788098b6c4b12c76fa2b3ab7d07c031ce1c61337dd8832ce5265a4c36106731",
+"from": "conteudo-stages"
+},
+{
+"name": "RS-taiyoroof_1_1.zip",
+"size": 3387172,
+"digest": "sha256:d16899e3b227b629e308b87e889a1e846e89982294aa90f1e6542ff489a00fc4",
+"from": "conteudo-stages"
+},
+{
+"name": "ruina1.zip",
+"size": 3253753,
+"digest": "sha256:6525a97c4748aa32f2dddba7956db7dd9ce71029f3c41ab0c0ff7c25437c042b",
+"from": "conteudo-stages"
+},
+{
+"name": "RuinedAlley.zip",
+"size": 1484491,
+"digest": "sha256:5064ed6c24bf7d35d95b064ae3884d050d17162ee5fcc84396731d1aec985f39",
+"from": "conteudo-stages"
+},
+{
+"name": "sakura2014.zip",
+"size": 7370566,
+"digest": "sha256:adfa1aa83fbf0325f3b679fbdc2c5263ffbaa4ea0255c4534b4daf3758518434",
+"from": "conteudo-stages"
+},
+{
+"name": "saltystadium.zip",
+"size": 11762751,
+"digest": "sha256:198a21fddb4e901b95a49c2003eac1c503bcfcac29d7bb9fa628942eaff964aa",
+"from": "conteudo-stages"
+},
+{
+"name": "SandCity.zip",
+"size": 7369924,
+"digest": "sha256:147fdf5324da6f478e9b9a84f6afd16ec7c9801eae403afa9d66b9b93ca61869",
+"from": "conteudo-stages"
+},
+{
+"name": "Santuario.zip",
+"size": 2987282,
+"digest": "sha256:b7872b6e841feeec35a89764077bde2ec81fd3d857c11802a866526889304c8c",
+"from": "conteudo-stages"
+},
+{
+"name": "SchoolRooftop.zip",
+"size": 5679921,
+"digest": "sha256:277334c0f4f34909d69d0b07a494982e4c44ddc3b0b10273f8a8d9a14cae2823",
+"from": "conteudo-stages"
+},
+{
+"name": "scruffydragon_day.zip",
+"size": 5052310,
+"digest": "sha256:f6501a326e31290efc3983e97b5d475fda1cafab3a2e46b0d115ffd2559e23bf",
+"from": "conteudo-stages"
+},
+{
+"name": "scruffydragon_night.zip",
+"size": 5037963,
+"digest": "sha256:295ce2675ac81c809205b24a0b1226fbd426c22a336d741c35b10edfb9e00bad",
+"from": "conteudo-stages"
+},
+{
+"name": "Seireitei.zip",
+"size": 2073661,
+"digest": "sha256:8d3203cd2efd2768abd500ca7d590f2087f73294e53a5b437c0594aeb8987e64",
+"from": "conteudo-stages"
+},
+{
+"name": "Senbonzakura.zip",
+"size": 4356713,
+"digest": "sha256:7f6ac01ef49d5dc48d2d79b2e96fe7a9eccd20ba59a62136bb07ab128c398175",
+"from": "conteudo-stages"
+},
+{
+"name": "sfa2_metro.zip",
+"size": 11923160,
+"digest": "sha256:a672242e02b4bb7e36a9ffd8912f5f2ff4cf0fea73a697abcd83991d9b16219d",
+"from": "conteudo-stages"
+},
+{
+"name": "Ship.zip",
+"size": 7926218,
+"digest": "sha256:efafdb8e4bdd7c90e904732406ff4aed533edaece18437a086c9f1eaa8f51b09",
+"from": "conteudo-stages"
+},
+{
+"name": "shrine-ow2014.zip",
+"size": 6747665,
+"digest": "sha256:24852a59e44da75322922979d69d53e5583cc3b9df9034c400a1f89f4bfbc710",
+"from": "conteudo-stages"
+},
+{
+"name": "shrine2014.zip",
+"size": 2707042,
+"digest": "sha256:5ecff44d2e8041694da95f4c20c604cb42b70bdd2b2f638937b9c086a43ba815",
+"from": "conteudo-stages"
+},
+{
+"name": "Sidewalk-Night.zip",
+"size": 3069044,
+"digest": "sha256:a14bb63d72289c5760f24ae3eca63a5a059a07615d7893680ecacbef7d6909cc",
+"from": "conteudo-stages"
+},
+{
+"name": "Sidewalk.zip",
+"size": 3076537,
+"digest": "sha256:d1afc3bf022204b3dbfd6ce6f0ffafa88a0ce1a13f3999bcbcafd953b00cea7d",
+"from": "conteudo-stages"
+},
+{
+"name": "Sky_Sanctuary.zip",
+"size": 7611971,
+"digest": "sha256:0626dd6ad1f93b025c15536863f4202bf624e8092b5ebe38970b0b0f81dbde0e",
+"from": "conteudo-stages"
+},
+{
+"name": "SM-MPR.zip",
+"size": 7397844,
+"digest": "sha256:c9d00967432fec608b8cd45165f79764a8682c5aabf4476d67bad3e4aac2fc83",
+"from": "conteudo-stages"
+},
+{
+"name": "snow2014.zip",
+"size": 6794248,
+"digest": "sha256:7294125b5b8ba74bb04f9f93008d1aec9a7cee7b1735234ff69032372e4057f9",
+"from": "conteudo-stages"
+},
+{
+"name": "SnowAurora.zip",
+"size": 8675775,
+"digest": "sha256:ab59ad34d6049fd010614d3bdb644e26991b303c7122a031ed591b2909594f85",
+"from": "conteudo-stages"
+},
+{
+"name": "spain98.zip",
+"size": 4876232,
+"digest": "sha256:c6be984b75fa5b0243d1caa583b77228dcab3af7feb34c0a2a9eec24d488d47c",
+"from": "conteudo-stages"
+},
+{
+"name": "SparklingZone1_1.zip",
+"size": 10361003,
+"digest": "sha256:cd36d6b8cc306cd89c4c79c145fb93e4a30dbfb406dfdae3a8112c9c75dd677e",
+"from": "conteudo-stages"
+},
+{
+"name": "stage0-720.zip",
+"size": 114131,
+"digest": "sha256:8fa4fe7cab716765eed2c86dde0ca45cab7f07f484639afd30907da87e7da5a2",
+"from": "conteudo-stages"
+},
+{
+"name": "stage0.zip",
+"size": 9339,
+"digest": "sha256:16e25c723efe93f31693120d0f9b99dc6a5c9729d88ad1da27b80e52a2fe555d",
+"from": "conteudo-stages"
+},
+{
+"name": "stage1.zip",
+"size": 5956,
+"digest": "sha256:ba3bbe6aab794051a1ab8bbdb8bea82594804996da68f0cfc7b589fbab7eb0d4",
+"from": "conteudo-stages"
+},
+{
+"name": "StardustCrusaders.zip",
+"size": 4881587,
+"digest": "sha256:b39c8cb03aa57aa927a5bfb245ed7cf5b1955d9c7c586afde7506d7d01c9ec6a",
+"from": "conteudo-stages"
+},
+{
+"name": "StormApproaching.zip",
+"size": 11196308,
+"digest": "sha256:2803cc9e364d556f7d552a1decce6c9957bb6069c402a19f43f33c898ef14462",
+"from": "conteudo-stages"
+},
+{
+"name": "SunsetRoad.zip",
+"size": 2008975,
+"digest": "sha256:e2dbc38866012fdd9ef5ccb536c2cc3a499a8c47024beb1c80c0e41d232f3ad2",
+"from": "conteudo-stages"
+},
+{
+"name": "suzaku2014.zip",
+"size": 13562520,
+"digest": "sha256:3fd5ed6dd95f6179efdba0a2e3b39cd8c6eb1c768c3593e44e021b782f93a83c",
+"from": "conteudo-stages"
+},
+{
+"name": "svc_factory.zip",
+"size": 4658135,
+"digest": "sha256:76fd8307569e198d5c8082017d67dcc96f495e736c629ac8a13339acbe6844fd",
+"from": "conteudo-stages"
+},
+{
+"name": "SW-Vader.zip",
+"size": 37374505,
+"digest": "sha256:abd1cccccd1cd0f3caa72d2f84f822d6d82858bc65ea9514ccf4db3a4037fb8c",
+"from": "conteudo-stages"
+},
+{
+"name": "Swamp.zip",
+"size": 3034481,
+"digest": "sha256:2f08b6b02f1ccdafc5af4def6f0a6602005eac5120f971a4cd3b6efcbcdd7067",
+"from": "conteudo-stages"
+},
+{
+"name": "SwampBridge.zip",
+"size": 3752605,
+"digest": "sha256:3c8903060f63695d35d5f198815f22b77e62cbea64c2a18b5d4779ace0647033",
+"from": "conteudo-stages"
+},
+{
+"name": "SwampyEstuary.zip",
+"size": 1615999,
+"digest": "sha256:51bcb3c247255d7b09cc78e47d0eb42d9e86e5c8284dbc1d270b34cb93449d82",
+"from": "conteudo-stages"
+},
+{
+"name": "SyuriTemple.zip",
+"size": 4747709,
+"digest": "sha256:a234364632b8f5f23dd0f4ff10ac8237cbe3672a47dd7c4c721401c89cc2058f",
+"from": "conteudo-stages"
+},
+{
+"name": "T2DevilKaz.zip",
+"size": 44225,
+"digest": "sha256:c3f4b13190f870ea6cc086e68c93dbb485f319940403639636f685b4d723e4d3",
+"from": "conteudo-stages"
+},
+{
+"name": "TempestPeak.zip",
+"size": 1112963,
+"digest": "sha256:268c02b5ee619b74e67b25089dedd8dc666531042e5ed8a24e6982ac2accdbca",
+"from": "conteudo-stages"
+},
+{
+"name": "TestRoom.zip",
+"size": 1663602,
+"digest": "sha256:e4b909b23c0418da65b55c69b15822ad1c2994301ea649486d190f499a6cc0cb",
+"from": "conteudo-stages"
+},
+{
+"name": "TG_University_Hospital.zip",
+"size": 8098509,
+"digest": "sha256:6071c982b8b8498f1e7ad98ba93932de439d60dcad94a8cc2f22471887d725d0",
+"from": "conteudo-stages"
+},
+{
+"name": "theaxis.zip",
+"size": 7386561,
+"digest": "sha256:4eac77bd9ba55a440542ff19756e18393d8b4e90909f761c7812528b2f81f441",
+"from": "conteudo-stages"
+},
+{
+"name": "TheBridge.zip",
+"size": 5842209,
+"digest": "sha256:0ab2a7f18737981f8b814c0800440348038f5a1f0061f23e9c171d9929d589ad",
+"from": "conteudo-stages"
+},
+{
+"name": "The_Axis.zip",
+"size": 7539678,
+"digest": "sha256:94f4cfdd23ba3b0a9f9397c81647930e7bf56a2b133ee64f72924f63da2be74d",
+"from": "conteudo-stages"
+},
+{
+"name": "THE_LAND_OF_ZEAL_1_1.zip",
+"size": 4462911,
+"digest": "sha256:a8dd7d5627256cb70f4a5379e24182314416e746a7ac6cfcc2ea6faf122ce0e8",
+"from": "conteudo-stages"
+},
+{
+"name": "ThousandYears.zip",
+"size": 3985574,
+"digest": "sha256:b405e4d54d5db690c226c0774980ce7278e915212844fe861fa12abfe2fce526",
+"from": "conteudo-stages"
+},
+{
+"name": "TimeChamber.zip",
+"size": 2740522,
+"digest": "sha256:a04a8dade1a228e1aa63700d53398e5ef9635e47459091955915ca9b2b652288",
+"from": "conteudo-stages"
+},
+{
+"name": "TKBLong.zip",
+"size": 3905330,
+"digest": "sha256:f701933c2e92fa861b085748255c09f570aa90e3e55bb32956aef24ebbfbb6a1",
+"from": "conteudo-stages"
+},
+{
+"name": "TournamentArena.zip",
+"size": 16006939,
+"digest": "sha256:80f394c52e6596177e8e416d19ed71720bb806647fcf4508b1b9d65f26a8ab28",
+"from": "conteudo-stages"
+},
+{
+"name": "TrainLine-Sunset.zip",
+"size": 5797008,
+"digest": "sha256:0ced14494c0fdb5b6f176c0b58e67565d9a37eef7a1bb0b663c3180ad97bb72a",
+"from": "conteudo-stages"
+},
+{
+"name": "TrainLine.zip",
+"size": 5795850,
+"digest": "sha256:ef8a9d5508a10b10e9abb4283c34ef833383e78ce7ef47b458ce7eacc470d2a2",
+"from": "conteudo-stages"
+},
+{
+"name": "TreetopLodge.zip",
+"size": 1450633,
+"digest": "sha256:45120ce397742b39e826db41a98889f2581ab8a75a6feb1dfbf43d6f53195202",
+"from": "conteudo-stages"
+},
+{
+"name": "Valentine_Mansion.zip",
+"size": 36397678,
+"digest": "sha256:303bad2e83410926ba310d5437561176750af6e299c95d7afb66c95074e2ea10",
+"from": "conteudo-stages"
+},
+{
+"name": "Valley_of_the_End.zip",
+"size": 34733055,
+"digest": "sha256:54f869b6b66d2143a2be30b6a7d7dd68a6475a0808abf2026c549f9083b8460f",
+"from": "conteudo-stages"
+},
+{
+"name": "VastForest.zip",
+"size": 5237899,
+"digest": "sha256:8df3d519969bcd24b55a7f087c351a3b7231744b39b2b1ca7b98bb08240faaea",
+"from": "conteudo-stages"
+},
+{
+"name": "Venezuela_Falls_Eddie_DD.zip",
+"size": 5184700,
+"digest": "sha256:667ba2e3d203bcaa89fa86ff1f09c821051ca103da65bec371671b7c6d629a58",
+"from": "conteudo-stages"
+},
+{
+"name": "Violence_District.zip",
+"size": 6481013,
+"digest": "sha256:e32abb206ccf8c1b329618e20acd6eecec267d96cf4fb08da8dff41297e904e5",
+"from": "conteudo-stages"
+},
+{
+"name": "VP_Randragon.zip",
+"size": 16734852,
+"digest": "sha256:5f92fe12a581bd14055e96bcef031bb7ecfec8e525068a337d0f7a3c3d9d7b21",
+"from": "conteudo-stages"
+},
+{
+"name": "VP_Training_Room.zip",
+"size": 9868186,
+"digest": "sha256:575659b817815ca1971de52c876f0108bafd1e396131ce51ea6bc4bf0b911b41",
+"from": "conteudo-stages"
+},
+{
+"name": "Wano_Kuni.zip",
+"size": 6177143,
+"digest": "sha256:a285b273cfae157720634e4aa5241da3ae9f71f576c3bd0798b37119976f9795",
+"from": "conteudo-stages"
+},
+{
+"name": "water2014.zip",
+"size": 2220109,
+"digest": "sha256:8d01d89ce3bca1a73e50dcd11c39c3f7d12b2c4fda49a14a4e0193a04fe5252c",
+"from": "conteudo-stages"
+},
+{
+"name": "Waterfall.zip",
+"size": 1462299,
+"digest": "sha256:560a0bbd65532b5f32ee5c8b9b8c9103979eb9f11c67c2767f786bcf28c5bcbd",
+"from": "conteudo-stages"
+},
+{
+"name": "WaterfallDojo.zip",
+"size": 5962134,
+"digest": "sha256:23ba321ab6b5cdf23a5f2a029e225513ad295bafd7ccf07fbe97fa68b7752150",
+"from": "conteudo-stages"
+},
+{
+"name": "WaterPillar.zip",
+"size": 8304658,
+"digest": "sha256:fee831a923ebec3dc54f0c78a53592c5d333a6c1f73e9624ee93f36e75fd717f",
+"from": "conteudo-stages"
+},
+{
+"name": "west2014.zip",
+"size": 8535956,
+"digest": "sha256:54bd81ae7adac916a2fbb9165cb15eacd7c8ca66ebb6348ab36abde85c55b70b",
+"from": "conteudo-stages"
+},
+{
+"name": "WestCityDestroyed.zip",
+"size": 14224231,
+"digest": "sha256:36a959d5dde72d39bf324dfe942ececdb7d0c66213078cfb154cc83b8b8538a8",
+"from": "conteudo-stages"
+},
+{
+"name": "WHP-Egypt.zip",
+"size": 270490,
+"digest": "sha256:e04d8fa37dc83f8ccc591ad666beef5f6d9497d3dd76eb78159bf4a68cba4a32",
+"from": "conteudo-stages"
+},
+{
+"name": "WinterBridge.zip",
+"size": 2068765,
+"digest": "sha256:79c7ef711a40410a726ba958d1c6fc299da357c39751b225c7b6e49c9657cbb0",
+"from": "conteudo-stages"
+},
+{
+"name": "WinterMountain.zip",
+"size": 3025376,
+"digest": "sha256:229b297a98f2eff2b7bff74dbaa24d2d04849bfeeeaf228341c3fd7eb2b83b21",
+"from": "conteudo-stages"
+},
+{
+"name": "WinterWall.zip",
+"size": 8829529,
+"digest": "sha256:5172738f5e02233b4dfa2300825585571236b47590a2a76ecc949966fa5b22f1",
+"from": "conteudo-stages"
+},
+{
+"name": "XMvsSF_RagingInferno-DAY.zip",
+"size": 3842112,
+"digest": "sha256:31378926c5e37cf25486f7ca57cf8c0cd01f99c257863ab9f169afde790766bd",
+"from": "conteudo-stages"
+},
+{
+"name": "Zeromus.zip",
+"size": 2410052,
+"digest": "sha256:d88045c72d3a12a5bafb48fc17fce3fd010866d8049fea657da51802a8b81f5b",
+"from": "conteudo-stages"
+},
+{
+"name": "Zeromus_Battle.zip",
+"size": 31192515,
+"digest": "sha256:08acfbd4b57d39ba9ebaa2114e69b8b55a6164a1f686b2ce8e8520b1c2379cb6",
+"from": "conteudo-stages"
+}
+],
+"504702561": [
+{
+"name": "AbandondedTemple.zip",
+"size": 26505692,
+"digest": "sha256:ae25137a07d3c8ec54912e0beb9c931417422cb7973f627e9d8361f4536b5440",
+"from": "conteudo-stages"
+},
+{
+"name": "AbandonedSubway.zip",
+"size": 38371802,
+"digest": "sha256:e58688e3ecd94cfd1bed54d469ba54bf3d414e787c317fdd62fdc0cbacc1fd6c",
+"from": "conteudo-stages"
+},
+{
+"name": "Actions_in_the_Lower_World.zip",
+"size": 21405918,
+"digest": "sha256:8dc0c5c4a0defd91536035329f13a714b31c91ce312ee3ed406adf5161391edd",
+"from": "conteudo-stages"
+},
+{
+"name": "A_Fateful_Crossroads.zip",
+"size": 33619374,
+"digest": "sha256:95d6ef45acefc74cdb01e49bcebb082fe9ab7c70d5df3e66dd93e9ce7b56e2f8",
+"from": "conteudo-stages"
+},
+{
+"name": "A_Fateful_Destination.zip",
+"size": 31497330,
+"digest": "sha256:0f96a2200bb11d15561e076b8550716f589a4f9d67307f25e34fef4a29727a76",
+"from": "conteudo-stages"
+},
+{
+"name": "Battle_at_the_Threshold.zip",
+"size": 40347075,
+"digest": "sha256:f35e3b5b4972bdbf6451453fe3c5fb06573d79cfa0873d5406f91f9035fb233a",
+"from": "conteudo-stages"
+},
+{
+"name": "Before_Night_Falls.zip",
+"size": 32680331,
+"digest": "sha256:8109d2489edef86920c41482d6510155bc611265007af69aa8e49a9519174556",
+"from": "conteudo-stages"
+},
+{
+"name": "BleachSR_DesertPillars.zip",
+"size": 17307061,
+"digest": "sha256:eb21e034645aa5c08e341f25fae787be258ed0aea38604af4f4fff0599ab3697",
+"from": "conteudo-stages"
+},
+{
+"name": "BleachSR_KarakuraRooftops.zip",
+"size": 11103252,
+"digest": "sha256:cc5291fd58460011d7352ed65fa6b78916340164d0f1ddb54a8811da287df2c3",
+"from": "conteudo-stages"
+},
+{
+"name": "Bleach_SokyokuHill.zip",
+"size": 11815973,
+"digest": "sha256:6a6f3ce464b3f2c9fe81efad79178945c9cad2db413955fdc65857bc0b0c2f4c",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_CityRuinsNight.zip",
+"size": 7131012,
+"digest": "sha256:b85d423320f7a7940d2d64cc07c9e391e0fe5958125b6c4121fb4c2572224e54",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_DesertEvening.zip",
+"size": 4327184,
+"digest": "sha256:3db29eebcd50ce546ccf5c0fb1a6578be44a181614e257e2b3a149ccb03ef4a7",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_DestroyedNamek.zip",
+"size": 7304558,
+"digest": "sha256:983f39a96ca3619cc4f7f452d0835fcf089037cb5f089558e3b53be199d21e66",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_MuscleTower.zip",
+"size": 7594231,
+"digest": "sha256:cfee8ab33c0bdc1cfd1639d0b32af7bab047daf601331de7ba3b65bcb6c141c9",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_Plains.zip",
+"size": 6968325,
+"digest": "sha256:e52195585a96ff8a7d76f3eba7041188dd6c9cad935478ce43e693733eb79138",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_PlanetVegeta.zip",
+"size": 4485175,
+"digest": "sha256:8b450f637d583ceed499a6988e4be89e06059be876cf9fe4a9cfb29152625ab7",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_RockyArea.zip",
+"size": 4020575,
+"digest": "sha256:94bd79044f58c5ed42ef8a69cb79c3d52703fb857c63f9ed7fb08fb6f9d7610a",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_SacredWorldKai.zip",
+"size": 9045425,
+"digest": "sha256:8f60854e53db45500bacd116a2f14326b9f331ec9b0a70d1438c2d6a2c8faee0",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_SatanCity.zip",
+"size": 3726049,
+"digest": "sha256:9d0ea58bd820aa075569513b4561dd7a834cc6c6f1802724358b7760cb7182bd",
+"from": "conteudo-stages"
+},
+{
+"name": "BT3_TimeChamber.zip",
+"size": 8840961,
+"digest": "sha256:34ed9450d1947d0958ca18deb9804287baa2a78e89ad37b7c8bec58834d22ace",
+"from": "conteudo-stages"
+},
+{
+"name": "Clear_Skies_over_the_Campsite.zip",
+"size": 17951784,
+"digest": "sha256:e51df93dbc1a27273fff52f955893af43fd8e3b2ba707684da46f16090a4c4bc",
+"from": "conteudo-stages"
+},
+{
+"name": "CoolingRoom.zip",
+"size": 12341703,
+"digest": "sha256:80e489fc71f1d12af9dd1774cc38bb113c0f5124533bbb6cd070f5e2c459344b",
+"from": "conteudo-stages"
+},
+{
+"name": "Crimson_Chapel.zip",
+"size": 20683774,
+"digest": "sha256:6ceb501306056ba697d5a844487a90179bd65a2e209b2d55a08fced3b5d22ecc",
+"from": "conteudo-stages"
+},
+{
+"name": "DaPoolroom.zip",
+"size": 20399271,
+"digest": "sha256:d2a5a1d35cd8013c00a208719daa7e16b475826006ba83a1c36ff740aad71bdc",
+"from": "conteudo-stages"
+},
+{
+"name": "Destiny_s_Entrance.zip",
+"size": 17956850,
+"digest": "sha256:69b280d2ca4a78868b6b211c893f2c30c2bbc01a69920f3860d05916d39a01cf",
+"from": "conteudo-stages"
+},
+{
+"name": "Dream.zip",
+"size": 6246157,
+"digest": "sha256:e3a7c892031b85de2ce79054473b968703a83454122ea5c92e2990ac83730717",
+"from": "conteudo-stages"
+},
+{
+"name": "Dusk_a_Curious_Transition.zip",
+"size": 2952687,
+"digest": "sha256:a4dc149dbc7aa554d3fe988b6ec3435a656acf016efb45a09f019ceaf9b6a370",
+"from": "conteudo-stages"
+},
+{
+"name": "Face_the_Surging_Waves.zip",
+"size": 47385518,
+"digest": "sha256:1450dd11a559e7f72acf554e40168a6190f3fbed7df63ca247f9994a3c7dd973",
+"from": "conteudo-stages"
+},
+{
+"name": "Gathering_of_Old_Blood.zip",
+"size": 17655496,
+"digest": "sha256:b03335500cada52d6ac974fff575923255cc9d8f57663ce7ffadfb8e2e6d98a9",
+"from": "conteudo-stages"
+},
+{
+"name": "Glowing_Mansion.zip",
+"size": 22096526,
+"digest": "sha256:ec0e6b1f45f08eba20b972580ad57c063d8c2c0f5099f9ee9276e20716b7883f",
+"from": "conteudo-stages"
+},
+{
+"name": "Great_Cat_s_Village_R.zip",
+"size": 16152087,
+"digest": "sha256:442cb08bd45528880a893004ce592442a0e1b645865797204bcbe6a5b46593db",
+"from": "conteudo-stages"
+},
+{
+"name": "Inescapable_City_Blind_Spot.zip",
+"size": 17601448,
+"digest": "sha256:5d85e4e21ab8d6ead7aa99b5574c3c0bf45ec6f68f0f1eb350d6b3e5ca184abf",
+"from": "conteudo-stages"
+},
+{
+"name": "KOFASCloneLabNight.zip",
+"size": 8231912,
+"digest": "sha256:c5dc7c65cfb3783a4428f2bce0e7483c04c10b467085438e65da544b2b2ddc52",
+"from": "conteudo-stages"
+},
+{
+"name": "KOFASMukaiLair.zip",
+"size": 4509203,
+"digest": "sha256:2ff44bf09ccb692e59e780b4f08e829662d04c9f7c6e6f66140f2d5667666d90",
+"from": "conteudo-stages"
+},
+{
+"name": "KOFXIVDerelictChurch.zip",
+"size": 44046286,
+"digest": "sha256:8673fbca663c0c67bc44fed8f29412eaf19ccd38e4e125be87016ec182799661",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_1.zip",
+"size": 51494849,
+"digest": "sha256:f1d42f4edc95a9e649b0d953c97850b8688d53f412af4b657e599e438dea14ac",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_3.zip",
+"size": 92836323,
+"digest": "sha256:0af6f1d3460fc4c2d068ff08300a6ae07bc9527dede28c48c245e146b215fbcc",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_4.zip",
+"size": 172327795,
+"digest": "sha256:a7160f9b71429f42806b6116fe31b49e81001f3a786a4048bd3879016abcb721",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_5.zip",
+"size": 55726236,
+"digest": "sha256:b9ec92ee3611cea1b973077fb3d131d631840b44932a720ba2bd61f5cd2a7af5",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_6.zip",
+"size": 71507828,
+"digest": "sha256:e38c947398981a47e788d403ac5605cfbda0eb556834125b7c0bae464b670cb2",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_7.zip",
+"size": 39717364,
+"digest": "sha256:238aa67e7ec1a55a98491d1d1ed12f5aaf8cbcacd409ac812bda2893396c286f",
+"from": "conteudo-stages"
+},
+{
+"name": "MAAB_Stage_8.zip",
+"size": 42403950,
+"digest": "sha256:7a6b2a6c739e55b31f77366ad6dda969bd083b87948f1c826c91d1809cf44c80",
+"from": "conteudo-stages"
+},
+{
+"name": "Magician_s_Night_EX.zip",
+"size": 12689288,
+"digest": "sha256:dbddfdad2244bbe39ee9d674a751817769295fee2ab7259db9dda1197cd5ba0f",
+"from": "conteudo-stages"
+},
+{
+"name": "mbskyhigh.zip",
+"size": 4330027,
+"digest": "sha256:9c920915a227de2788cf598f20cb630759a425a78d1176960ca41d5394f72bc8",
+"from": "conteudo-stages"
+},
+{
+"name": "Midday_Coincidence.zip",
+"size": 47888292,
+"digest": "sha256:c74c7ce066ba61b7982b061e9e3444e26c56a96403a3433e5c9209f86df549a9",
+"from": "conteudo-stages"
+},
+{
+"name": "MKDALostTomb.zip",
+"size": 5176728,
+"digest": "sha256:6847e750002743887017353e7d6cd7666ed29b2195232bd34418deabbcd2f30c",
+"from": "conteudo-stages"
+},
+{
+"name": "Momentary_Visitor.zip",
+"size": 30143665,
+"digest": "sha256:3d999f5bf4a4e89f5f1bc484887dd92af82c3b968b0eba3de09cf5337ec88551",
+"from": "conteudo-stages"
+},
+{
+"name": "Moonlit_Altar.zip",
+"size": 25474786,
+"digest": "sha256:2e47b560619ee8eb75571c6b1577fcbe87385dd9167652d24b390f9fb44a7918",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-abysstemple.zip",
+"size": 1137371,
+"digest": "sha256:e22efc9469200d0ef954a6f3fd01e5cb4d6fa12a25aa2241346ce66e9a331d1c",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-airship.zip",
+"size": 2240743,
+"digest": "sha256:bb7afeea6aa630628f11e81e532f23db472ad68bef15485324ddd99a40f49c62",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-cavern.zip",
+"size": 1532705,
+"digest": "sha256:324ba736a1e3c3804462c73e51b9f0c25ea69f45e09d98759884ab93dc562a98",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-circus.zip",
+"size": 3548543,
+"digest": "sha256:0f14cf3135100030360cf4627ee9fd306bd1ba848e7cda6eee5ebfbab25613f7",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-clocktower.zip",
+"size": 2835140,
+"digest": "sha256:fa584b5cecc7b5be440127ad4410d06b374d9db3918f3752c7ea66639ddcc800",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-desert.zip",
+"size": 2599907,
+"digest": "sha256:22837755d62bf37c0de050906e901162a6cfdb83139d3ae81b13fdf5c358d23e",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-industrial.zip",
+"size": 2404291,
+"digest": "sha256:aacb44df865999eb13672958b26e0c3dfaf978db5b8fe6dfc1d3d1214f6c5903",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-river.zip",
+"size": 2219600,
+"digest": "sha256:398d93e11493827fb3f65072c1bf7746d9a844a941b7e672b50e59f9fbd34cbd",
+"from": "conteudo-stages"
+},
+{
+"name": "mvc2-swamp.zip",
+"size": 2008723,
+"digest": "sha256:6c441791f39ba03a2c2e707f09ebb5dec7e79642895475291fb638953dac9ac2",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_1.zip",
+"size": 8680077,
+"digest": "sha256:8219a543eb639d0bc34ba06c932c8cde6b64ea2dc4f8c6caf5b546b418144d29",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_10.zip",
+"size": 11145545,
+"digest": "sha256:263539e4b271069c657ad21fd0f69bb38cafa3cad194978e3e0989567bc07801",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_3.zip",
+"size": 7074140,
+"digest": "sha256:faa4d84ee9e6a139dc82768eb085112c319ab9f17d08651840e2fa997fb58be2",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_5.zip",
+"size": 8754083,
+"digest": "sha256:baaa64f15a7caa7c77026e5b9f63e4afe8adfa23f207102b25089c2f8f997987",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_6.zip",
+"size": 4455192,
+"digest": "sha256:237760bd87b5a0ab2c54a4bf8705e787a4f46ef039407c98300fb35bc996c891",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_7.zip",
+"size": 8347612,
+"digest": "sha256:8788b2381088302210d15368e5ae96c678b9d112a8f217718402cff5b578a458",
+"from": "conteudo-stages"
+},
+{
+"name": "NPBZ_Stage_8.zip",
+"size": 12489157,
+"digest": "sha256:ab9b6f7a194db99fa75dcf696549cfe71b8407e94a6aa2a95c0afb2a9e373a71",
+"from": "conteudo-stages"
+},
+{
+"name": "Permafrost.zip",
+"size": 25043582,
+"digest": "sha256:3ae425f98e984e5c21f267f9ee40ee7baaea7c8e76eec7ae8489e3833bffd1b5",
+"from": "conteudo-stages"
+},
+{
+"name": "Plaza_at_Dawn.zip",
+"size": 31644580,
+"digest": "sha256:7b0df3adfdc718193e9628d7898b813a1319094ead47da921e462698b15e30df",
+"from": "conteudo-stages"
+},
+{
+"name": "Prison_Tower_-_Hall.zip",
+"size": 25577303,
+"digest": "sha256:d3be5841df449b58648c601895f6dd8b22a5c2f3817553b3ee386bc0f5be7287",
+"from": "conteudo-stages"
+},
+{
+"name": "purgatory.zip",
+"size": 4037994,
+"digest": "sha256:5b423b8ee592b4fd6905caae07ee539b28fec53aed88a83d826f3fdc0af1aed7",
+"from": "conteudo-stages"
+},
+{
+"name": "PXZ2NewYork.zip",
+"size": 3185210,
+"digest": "sha256:d58b92f7cf737181f0061f581621d9c59fe3230d10e7206073e2484a85a65889",
+"from": "conteudo-stages"
+},
+{
+"name": "PXZKoryujiEstate.zip",
+"size": 4048409,
+"digest": "sha256:a973ed5ba12785b21f18bf7cd8510850bff644ece9c8c3e0f4fd25e5e137c048",
+"from": "conteudo-stages"
+},
+{
+"name": "Rainy_Moon.zip",
+"size": 21534897,
+"digest": "sha256:c290a99385ef8b3d1d678367333792392781ae180db8a725cd5c69a6e6982fd5",
+"from": "conteudo-stages"
+},
+{
+"name": "Red-Sprouted_Memories.zip",
+"size": 23659736,
+"digest": "sha256:80efa46883e56456637119ff8cfd4ed4044db68a68594a1b10c8490ea650ad69",
+"from": "conteudo-stages"
+},
+{
+"name": "ShadyGarage.zip",
+"size": 10617234,
+"digest": "sha256:94bb4f8dacf76599df39a4676ed30bb2b848e54f5e106e528de4e0d44bb48423",
+"from": "conteudo-stages"
+},
+{
+"name": "Shining_Colosseum.zip",
+"size": 28685332,
+"digest": "sha256:e59197daddd397304ccd3e6f723de22ddf9b6020b1c35d14dde2f49441d8190e",
+"from": "conteudo-stages"
+},
+{
+"name": "SM64BowserInTheDarkWorld.zip",
+"size": 3618869,
+"digest": "sha256:cddaf5ee07d45ba60501d0962d1eef8e6146ca59b6ab9fd2ba6bdcdbc610800b",
+"from": "conteudo-stages"
+},
+{
+"name": "StrangeDimension.zip",
+"size": 8694124,
+"digest": "sha256:985a332769603cf97d46fdcd6f6598ebac019d8c17c580e85c96b5b90dffe7f3",
+"from": "conteudo-stages"
+},
+{
+"name": "Summer_Sky.zip",
+"size": 17079066,
+"digest": "sha256:b21cf589ad56ee8204bafd5852e56af9f0c3f4a928b095ff85e7a91aefd13a70",
+"from": "conteudo-stages"
+},
+{
+"name": "Tatami_Deathmatch.zip",
+"size": 19012253,
+"digest": "sha256:b5bd8e2d3587a0069b783a8a60fb44446da86087a05ea404c07243a5e0a3bd12",
+"from": "conteudo-stages"
+},
+{
+"name": "TheSubway.zip",
+"size": 9980373,
+"digest": "sha256:a314e7213caee2f9be277582096516c9372782de13fcb94817ce9eb0ef4a616d",
+"from": "conteudo-stages"
+},
+{
+"name": "The_Promised_Day.zip",
+"size": 24877492,
+"digest": "sha256:bb4f7ff9d9f99212bee0520e53be542c6878267d814611ba7d5ce5ef990e0965",
+"from": "conteudo-stages"
+},
+{
+"name": "Tomorrow_s_Collapse.zip",
+"size": 34021394,
+"digest": "sha256:b55466ecfbefae5512bb962fc11093ccdb66c5133b9b9d92b16d5b0612faa671",
+"from": "conteudo-stages"
+},
+{
+"name": "TrenoBattleArena.zip",
+"size": 2356683,
+"digest": "sha256:0f0d53cd42ccfb6b9b8f0687b42a408d09e702b857639c66828163c1a98ace3e",
+"from": "conteudo-stages"
+},
+{
+"name": "ub_herostadium.zip",
+"size": 6002456,
+"digest": "sha256:ac03b0ef534d7c716c5c18f9b8a306346a81dd29e6556cf395e1a60b307f701a",
+"from": "conteudo-stages"
+},
+{
+"name": "UltimeciaCastleBridge.zip",
+"size": 2744110,
+"digest": "sha256:5d6b695f15e51281ed81e8c109953899e4d819e279e2bb2c3cae2cb70871bc2b",
+"from": "conteudo-stages"
+},
+{
+"name": "WindMill.zip",
+"size": 9180631,
+"digest": "sha256:86ca901af6553f26bc3c2aac4327e9480f4481dd3731c7f02634dbc70138007e",
+"from": "conteudo-stages"
+},
+{
+"name": "WindMillNight.zip",
+"size": 6766425,
+"digest": "sha256:76e6eefceef36650a525f7c9e4c353340580f4cdc13db6a9c827bc32d6491435",
+"from": "conteudo-stages"
+},
+{
+"name": "WondrousPlayRoom.zip",
+"size": 24165569,
+"digest": "sha256:3cb1905084680a25d8c6f615e16db2a5f4cec04df86edcee0d32ac92165446ac",
+"from": "conteudo-stages"
+}
+],
+"504702575": [
+{
+"name": "01__BLEACH_OST_-_Shiro_Sagisu_-_BL_29.mp3",
+"size": 319821,
+"digest": "sha256:600b2c95854bce44467806864aaa6316385d36ffad53b4ae1dca5ed7d2b07768",
+"from": "conteudo"
+},
+{
+"name": "02._The_Meteor.mp3",
+"size": 5352197,
+"digest": "sha256:a820a22839ec3e7ed9bf949a012adb10cdbf2b678dae7ed6f2d77efbe0258f41",
+"from": "conteudo"
+},
+{
+"name": "03__BLEACH_OST_-_Shiro_Sagisu_-_BL_73.mp3",
+"size": 1351749,
+"digest": "sha256:baa3c816eb5be48c1f46e47fcc90b25e32d229aeba4172f5a3d0f82c9113919a",
+"from": "conteudo"
+},
+{
+"name": "04__BLEACH_OST_-_Shiro_Sagisu_-_BL_75_-_Crisis.mp3",
+"size": 1497141,
+"digest": "sha256:b2940773fae89af1bbb486e3ff9fd2020e50be28dbac50b36b342e93a83c3085",
+"from": "conteudo"
+},
+{
+"name": "06__BLEACH_OST_-_Shiro_Sagisu_-_BL_21___Ikorose__Shinsou___.mp3",
+"size": 282717,
+"digest": "sha256:556a170fb3f7390310e156522e9df6e57ccb3021bf43c3b8c4b36339fe4651a7",
+"from": "conteudo"
+},
+{
+"name": "09__BLEACH_OST_-_Shiro_Sagisu_-_BL_82.mp3",
+"size": 1987605,
+"digest": "sha256:d756c2ae06d1542f3b134b4f960b97ec46ef9fde79080d5140bfeefedd0211b5",
+"from": "conteudo"
+},
+{
+"name": "12__BLEACH_OST_-_Shiro_Sagisu_-_BL_16__Reminiscence__-__Bankai._Senbonzakura_Kageyoshi__.mp3",
+"size": 2910141,
+"digest": "sha256:4e05eddbd711cd9da032edf3ac84c06efd473eadc8fe4131fc2f08ba38a1c8b5",
+"from": "conteudo"
+},
+{
+"name": "44._Challengers.mp3",
+"size": 7535289,
+"digest": "sha256:0d699a29f826a504188cad0b050f89693165bab6e4428fd07c7b4fa29deea07b",
+"from": "conteudo"
+},
+{
+"name": "9009.mp3",
+"size": 7309772,
+"digest": "sha256:547a625767df1dda12d79f0f8b5f0ee67418f98d2fa98952732ef2e25e22587f",
+"from": "conteudo"
+},
+{
+"name": "afterschool.mp3",
+"size": 1158836,
+"digest": "sha256:0b975629f91195e73b4806f78723252343b696f764b1076f9715d6b54f23fe9c",
+"from": "conteudo"
+},
+{
+"name": "AirBase.mp3",
+"size": 7808953,
+"digest": "sha256:1a4342b22e0ae8f3e2acc647efa35173c897e30ae76b83f0a309276849532693",
+"from": "conteudo"
+},
+{
+"name": "akumadrops.mp3",
+"size": 2787995,
+"digest": "sha256:2e7184c99a2a7532cf628b760f802db8bf53feeb521d6f24cee993f0e3a92ca8",
+"from": "conteudo"
+},
+{
+"name": "b1.ogg",
+"size": 369868,
+"digest": "sha256:3125307d0695c48645945819c2ca737c490098572215d2480dff84e48dadea92",
+"from": "conteudo"
+},
+{
+"name": "backwardstrain.mp3",
+"size": 1848308,
+"digest": "sha256:b9b16e4188a6d11c297cba643060bc5f97223fa8afa7fe22689c86a59820aee6",
+"from": "conteudo"
+},
+{
+"name": "BambooForest.mp3",
+"size": 2566615,
+"digest": "sha256:c136bb40da5d95a64256e2f638a1e592839e3f42e8b04c7dc0b6ecb7c8fd7ec6",
+"from": "conteudo"
+},
+{
+"name": "battleb.mp3",
+"size": 3357596,
+"digest": "sha256:1d673dea472694c70636033b296754bd809842330feb164068e8831a2f5613b2",
+"from": "conteudo"
+},
+{
+"name": "Beach.mp3",
+"size": 1833514,
+"digest": "sha256:c942e5f5f3e9052fafaec08db2ffb288b227012423cff9d42d2636a6d3d5a461",
+"from": "conteudo"
+},
+{
+"name": "BlackOmen.mp3",
+"size": 6550498,
+"digest": "sha256:e61ff29ee91f4a95ea89095a8113e6cb390936edc1daf854be66af383321498f",
+"from": "conteudo"
+},
+{
+"name": "BlazingHideout.mp3",
+"size": 848501,
+"digest": "sha256:c7d5d110ec82d3f5ff53a9d8467751d8b68069c00013fddd1eb9fa626c117477",
+"from": "conteudo"
+},
+{
+"name": "Bloody_Roar_2_OST_Dome_Theme.mp3",
+"size": 4569645,
+"digest": "sha256:6189ed4e3714bfbcc1342851df16011f4f640a2506086e1ad853ee339a8f5489",
+"from": "conteudo"
+},
+{
+"name": "BoatVillage.mp3",
+"size": 2327659,
+"digest": "sha256:229df09547e25f09e100a81e81c9a6eb768d787e5dff8ff4cd4560b22b30ef1a",
+"from": "conteudo"
+},
+{
+"name": "botanicboogie.mp3",
+"size": 1751996,
+"digest": "sha256:60854efe985b558951b3ad25929d8dea3b9313493da3f4bb93e842fb9b5141cc",
+"from": "conteudo"
+},
+{
+"name": "Calamity.mp3",
+"size": 8121084,
+"digest": "sha256:e893cd008d0f50483eae80f090a64bb2b7c71b5e381b76830b8a3c9bba3da2dd",
+"from": "conteudo"
+},
+{
+"name": "Caravan.mp3",
+"size": 1197387,
+"digest": "sha256:ec05ec677a8af9d2e1c95f5acc608b5094bd7649ab7a662681e5bfdcdd095b29",
+"from": "conteudo"
+},
+{
+"name": "charmeddeath.ogg",
+"size": 3730767,
+"digest": "sha256:377889a02905e503a4ffa1d7bbcac1ea0e9a0a1317a0982a8f8a8da1a5b7e366",
+"from": "conteudo"
+},
+{
+"name": "chattingsmack.mp3",
+"size": 1050740,
+"digest": "sha256:d2d7f0d0aa19ad6af78f1b7f18224d88e8b6d195117f481e56ac1bd13a868f3e",
+"from": "conteudo"
+},
+{
+"name": "CherryTree.mp3",
+"size": 2868916,
+"digest": "sha256:10bddd6639bd48149ce93501b976a9ce84b0c0cc4fca00e23e7e0ebce8892704",
+"from": "conteudo"
+},
+{
+"name": "chillybreeze.mp3",
+"size": 2625908,
+"digest": "sha256:ce98d5d8c7bc7dab0dc7301733e1b0ce7a558a0069fb259c5f071c1ccacb2c2c",
+"from": "conteudo"
+},
+{
+"name": "cinco.mp3",
+"size": 4082420,
+"digest": "sha256:ca23d02ec96b64c0d35c9e29d3d96902c934aaa9f3b8ce3cb2fb02e03fee54ca",
+"from": "conteudo"
+},
+{
+"name": "cog.mp3",
+"size": 3805604,
+"digest": "sha256:f14c85842decb5eaa6bc611c04f63cea8ba01cdcebe2afc6f28ed1fec73ca0d3",
+"from": "conteudo"
+},
+{
+"name": "Concrete.mp3",
+"size": 4365380,
+"digest": "sha256:7934f6f48ef2dcbe0f014c89a35b7e5cfc223593fc1ea65fe19a8460ae4efa13",
+"from": "conteudo"
+},
+{
+"name": "CPS2_Originals-Yamcha__Final_Arrangement_.mp3",
+"size": 5319888,
+"digest": "sha256:59525c4602d289bec332c31954017064652a4438ecc320cfe473836490aa79b7",
+"from": "conteudo"
+},
+{
+"name": "Crash.mp3",
+"size": 3130848,
+"digest": "sha256:c92236afc431bc7a03ee35d6fa12bc1c16269555888e47621c9181ff35e21b9a",
+"from": "conteudo"
+},
+{
+"name": "Crucified.mp3",
+"size": 1702600,
+"digest": "sha256:dedde45b8f46f82e4a23d253b191acc3d0a9104b857d60880e9d023bf3268174",
+"from": "conteudo"
+},
+{
+"name": "cvs2_stadium.mp3",
+"size": 4389481,
+"digest": "sha256:a67c4c399161e36cc5340b956b439d516a70dc305ab495ec235558d9e8eb5ebe",
+"from": "conteudo"
+},
+{
+"name": "day3.mp3",
+"size": 5724500,
+"digest": "sha256:a4f98ed7267e6bc1a53f8f8cdb984dabcc7483cb79dc418818c42a03ce46fcc2",
+"from": "conteudo"
+},
+{
+"name": "decidero.ogg",
+"size": 7102864,
+"digest": "sha256:fa769578d94dc9500d3558f57c90787d428787c25a8d6be398990e80eba1e524",
+"from": "conteudo"
+},
+{
+"name": "decisions.mp3",
+"size": 5297852,
+"digest": "sha256:0c849d7414340d817e29c4ac94976e5e9d56d498e9032b449df47303bae602b3",
+"from": "conteudo"
+},
+{
+"name": "devorados.mp3",
+"size": 4671188,
+"digest": "sha256:92e6bcb3b5937dafe4a114e88f5fb4e6dc64d26ddde82db1af9c4c4959197123",
+"from": "conteudo"
+},
+{
+"name": "Digitalize_System_-_SMT__IMAGINE.mp3",
+"size": 5867289,
+"digest": "sha256:b0f15aae5ca30f7cc129fa542db3789c18312d3905e90ca1346e1b13c02540d4",
+"from": "conteudo"
+},
+{
+"name": "distortedarcade.mp3",
+"size": 4110908,
+"digest": "sha256:994888989b0235d783c556f9bffc2c3a19295bb0086c049a4f7322af92cd4524",
+"from": "conteudo"
+},
+{
+"name": "Dohsaki.mp3",
+"size": 1830661,
+"digest": "sha256:4b3902887d3e8c524658e0c89acc1e0aebb0474a57015da4087c26c09dbaba3c",
+"from": "conteudo"
+},
+{
+"name": "DungeonBoss.mp3",
+"size": 1944904,
+"digest": "sha256:9844131ed0ea78304b03f6bd18b2d1d8bcc28429007c2f7d34d45b9fa4cdba93",
+"from": "conteudo"
+},
+{
+"name": "EcclesiaBoss.mp3",
+"size": 4769485,
+"digest": "sha256:f0cb89db2064ba5aa2a39115f7b9b53090055ec868c2e969bc84f3cdbc2dd94c",
+"from": "conteudo"
+},
+{
+"name": "felloutofbed.mp3",
+"size": 318451,
+"digest": "sha256:cd90b1565a26ceb510f7674da3a5cba2894ef4264fd0689a2839c8a01dbe3c09",
+"from": "conteudo"
+},
+{
+"name": "fighttheme.mp3",
+"size": 1734404,
+"digest": "sha256:63032fe261501c40e2cb7adf23cdbffb1d0c69ea05ebd8f78df2317a377495c5",
+"from": "conteudo"
+},
+{
+"name": "Final_Valley__upper_.mp3",
+"size": 3145284,
+"digest": "sha256:0fc90996099ca721ce13eb94d10ca4da534be729b281f4b183f847d7498714e3",
+"from": "conteudo"
+},
+{
+"name": "FireCapital.mp3",
+"size": 2679451,
+"digest": "sha256:b2cf2e05c178033785f119afb53c7c016a5810b2e4a55ff150a20ee3b0d7090c",
+"from": "conteudo"
+},
+{
+"name": "FireMushoku.mp3",
+"size": 6069327,
+"digest": "sha256:5b6ae89be5e0b1a2aa458b44de640adb0ce76b3b4599d6196671578d083c59d7",
+"from": "conteudo"
+},
+{
+"name": "floor1.mp3",
+"size": 1438844,
+"digest": "sha256:4360feb66e779bf748df1dffcf18716661d99e987754049e3ecd50e2d5fb6c18",
+"from": "conteudo"
+},
+{
+"name": "ForestFloor.mp3",
+"size": 1064039,
+"digest": "sha256:f03a170d184dd1ed3ffac65e4cc99c3f3d78290480bc3edc7231b35c2c2a4761",
+"from": "conteudo"
+},
+{
+"name": "FrozenFortress.mp3",
+"size": 1266749,
+"digest": "sha256:8da7b13cfcaae6f55776843fe298f9a01215691fb7c9145f1237c9a27ba4b07b",
+"from": "conteudo"
+},
+{
+"name": "Galaxy.mp3",
+"size": 2082317,
+"digest": "sha256:8fb2b105bab8f6b80b2dd974fbf20a9b3e0a23951e3ca458bbf70cb758d8214e",
+"from": "conteudo"
+},
+{
+"name": "Gambit.mp3",
+"size": 4967159,
+"digest": "sha256:6d01bdae5984a9812f27772aecc894b558c91d932c11b47a469ef1edf6b36d4c",
+"from": "conteudo"
+},
+{
+"name": "garbaselect.mp3",
+"size": 2499716,
+"digest": "sha256:cf68819aed3cc503dcbc474fa646030336b8e66e71825e1dd02747a5729273eb",
+"from": "conteudo"
+},
+{
+"name": "Getter_Robo_Arc_Getter_Arc_Shine_Spark_theme.mp3",
+"size": 3955882,
+"digest": "sha256:1c9e2a848314a4ce2e6ed9e1c892eb39d7dfa2a5c435c3c3c13bdbf93c94ed34",
+"from": "conteudo"
+},
+{
+"name": "GoldenPlain.mp3",
+"size": 1255593,
+"digest": "sha256:8f8f012a4984c8c2db029ae881397a7c31a0fb093d08799ccdbfaf63b38ccfbe",
+"from": "conteudo"
+},
+{
+"name": "GroveForest.mp3",
+"size": 2516577,
+"digest": "sha256:95108e3417069ecd8843226eadef48cb50a7c1062c66adc4ec7996ca3d09a840",
+"from": "conteudo"
+},
+{
+"name": "heavenfuzz.ogg",
+"size": 1890481,
+"digest": "sha256:87f4ff245af17ca14b7a9f95c6b9fea98450ef4cc1b9c5be3d18e90b21d9d849",
+"from": "conteudo"
+},
+{
+"name": "holhorse.mp3",
+"size": 9265087,
+"digest": "sha256:8188739e1e34628d83b8295b7e13152b28259f23f16f51e827320f492e111317",
+"from": "conteudo"
+},
+{
+"name": "Hope.mp3",
+"size": 807621,
+"digest": "sha256:a90dc8f40d9deccd790b2707d7d13d51220237a2a7f5a419a73a6f1966b999eb",
+"from": "conteudo"
+},
+{
+"name": "horizonseparates.mp3",
+"size": 3753391,
+"digest": "sha256:f14545b2e1f65a4ab77e81a1d1aca8cfd64f9b94db2df0722e54625429a33b17",
+"from": "conteudo"
+},
+{
+"name": "Hunting_-_Digital_Devil_Saga_2__1_.mp3",
+"size": 3660194,
+"digest": "sha256:597dafb0da5ab968ba56439bc643696584aaf81058efec06d266c10af123fed1",
+"from": "conteudo"
+},
+{
+"name": "iceshocker.mp3",
+"size": 2695964,
+"digest": "sha256:3bee319fec704706f6592b2a0e7188f788bdbfefea5b17293957f08bafccd15b",
+"from": "conteudo"
+},
+{
+"name": "InfinityMijinion.mp3",
+"size": 4996944,
+"digest": "sha256:119b2fe1437fbd77e8bb15048b8f53d934242854a26512306f220bed42add912",
+"from": "conteudo"
+},
+{
+"name": "Juggernaut_Stage.mp3",
+"size": 3192263,
+"digest": "sha256:c7522ea14fac841ad0b576e08bbe081eed33b4f1ef826c2a71ba9d745c17130e",
+"from": "conteudo"
+},
+{
+"name": "Julesvale.mp3",
+"size": 1157244,
+"digest": "sha256:2bd9780074be691f9b62f4e1b14965950cffaf7fd6fcbccb7c3f177e99345b4d",
+"from": "conteudo"
+},
+{
+"name": "JungleForest.mp3",
+"size": 2356916,
+"digest": "sha256:a9ea7e7a067f4f8d3404ce039ff532c4b014c2acd316c47ff5c1816fe82c91bc",
+"from": "conteudo"
+},
+{
+"name": "KaedeTree.mp3",
+"size": 2273324,
+"digest": "sha256:fbc4d37df985703fe570e8fb6625239b05d0511ec85c19cb38b12e645e8d8e04",
+"from": "conteudo"
+},
+{
+"name": "kether2.mp3",
+"size": 3045739,
+"digest": "sha256:cb2b600bbd48ad7c4ccfc8f812abbf8c1b29dcb54b97ae97e8e6c3b90675e194",
+"from": "conteudo"
+},
+{
+"name": "KingCrimsomMansion.mp3",
+"size": 2411523,
+"digest": "sha256:55fff59eff4587866617c258fb74be3a05fe763f51f40e46eb2539b302fd4573",
+"from": "conteudo"
+},
+{
+"name": "Kiri.mp3",
+"size": 7839259,
+"digest": "sha256:853e2eda55d99d1b15ec64338c0bff927feabab9b5ec81f8298770d663c5de78",
+"from": "conteudo"
+},
+{
+"name": "La_Distancia_Para_Un_Duelo.mp3",
+"size": 3301893,
+"digest": "sha256:8e26b144834b378f21687cd9159e694495270b51262962df7869103c75c731d7",
+"from": "conteudo"
+},
+{
+"name": "livegoodlife.mp3",
+"size": 1788168,
+"digest": "sha256:6a4ab357edfbbe14a7aa73a0cb03c92161d3203107fee1f480e0f627427a8d9a",
+"from": "conteudo"
+},
+{
+"name": "lovefilledshoes.mp3",
+"size": 2747804,
+"digest": "sha256:c59d1509d126c676b22d6d036be3b3fdd574b0eb26f0bbb8aa9a095d84e668b1",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_AbyssTemple.ogg",
+"size": 364584,
+"digest": "sha256:a0f425dd0d9e9344de5f14380d5fdefad4f1a7b51bf45df4e6a4f39056208953",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Airship.ogg",
+"size": 812395,
+"digest": "sha256:bc250fbe8025b1878c9392950ef70803dcafe3ebeda515af625f76d78bcf14eb",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Cavern.ogg",
+"size": 624023,
+"digest": "sha256:31c2b5f51b643ee63adbf34fa93e4fb535e9ca4c0314fca94abb1248e155ff2f",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Circus.ogg",
+"size": 1018430,
+"digest": "sha256:fb546a04afd00407a24bb09346442f89ee5fa13638982c6c5644598c02f2eed0",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_ClockTower.ogg",
+"size": 884517,
+"digest": "sha256:134225fbc1bcd49d21712e342c25ff011b7c6c279d4d7106d5abfe97bd6a7385",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Desert.ogg",
+"size": 1316096,
+"digest": "sha256:eba208ac49994cc96fca3ed17a29b211f0f99d07be82ff1d5cea1ab80b52ca15",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Industrial.ogg",
+"size": 985663,
+"digest": "sha256:3feb3f6ac771bbbc8bee9d6ea3edf6660afc70e6e114fbdb4d1ca72f977b4f8b",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_River.ogg",
+"size": 759919,
+"digest": "sha256:94da56fff4249f26f766c03271307aae06203e61f33453ac877bcad1ca549808",
+"from": "conteudo"
+},
+{
+"name": "MarvelVsCapcom2_Swamp.ogg",
+"size": 788924,
+"digest": "sha256:de587e203adbb1afd32f26fb1436e961f7159f3a5fda1982ce746564d9d75501",
+"from": "conteudo"
+},
+{
+"name": "MBTL_Moonlit_Altar_TWS.mp3",
+"size": 3839085,
+"digest": "sha256:f7625ccc0511191a091ebfeb42a4d54dac1396cd30b84be61f6355433ddb8ee1",
+"from": "conteudo"
+},
+{
+"name": "memory.mp3",
+"size": 3372587,
+"digest": "sha256:3773fc723389d26dba79a673d9d99c05521c9fb94b703d3e7e2b69593081829e",
+"from": "conteudo"
+},
+{
+"name": "MerchantPort.mp3",
+"size": 851298,
+"digest": "sha256:745e41c3f6f1830000905270162df7af3b84313d2bbe174ee82499da7f10a636",
+"from": "conteudo"
+},
+{
+"name": "metroidlavaboss1.mp3",
+"size": 7368152,
+"digest": "sha256:9d86c358df89200bc548f3c0eedcbff243cea9fd1a2fc3857d8d92a1bcbf67b6",
+"from": "conteudo"
+},
+{
+"name": "Mount.mp3",
+"size": 7571372,
+"digest": "sha256:ca16b9de56128cfb4c42fffa6b0c60f57e0f19f9a76c29419bbf5a52d90e6287",
+"from": "conteudo"
+},
+{
+"name": "Mushoku2.mp3",
+"size": 6209486,
+"digest": "sha256:6f0cfa27c6c4472b52b713aca542d385d9fb1c209146356820cf05aa1ed3b52b",
+"from": "conteudo"
+},
+{
+"name": "naniwaarcade.mp3",
+"size": 2933156,
+"digest": "sha256:5f8215d4422a9227df5a0332e520c9d620ac0c3f81a8a5d17f8479613d228b57",
+"from": "conteudo"
+},
+{
+"name": "neversleepagain.mp3",
+"size": 1728788,
+"digest": "sha256:d0f650310ec1fe3f2c45368196cf0910c4e5976dc7d81ddc9a05320b93ec6d61",
+"from": "conteudo"
+},
+{
+"name": "NightmareTower.mp3",
+"size": 1833711,
+"digest": "sha256:e16035386f5407098bd4b7812519f52ffe01c7e28fe3142e170734da4187e8f8",
+"from": "conteudo"
+},
+{
+"name": "normalbattle.mp3",
+"size": 3411452,
+"digest": "sha256:518fbacbc35696881fc777ab180c20e277c500c3626aff2bbd739ee241ff5643",
+"from": "conteudo"
+},
+{
+"name": "ObscureRoom.mp3",
+"size": 1889637,
+"digest": "sha256:39ad15738c7bf4b6bbb833da56103b8c717e8ad9051c9dc6ee464da303db3083",
+"from": "conteudo"
+},
+{
+"name": "odd.mp3",
+"size": 3865196,
+"digest": "sha256:52c315cd3c90b58b350551b925216aa4264365f01720984bfb06f6ee9322ff4c",
+"from": "conteudo"
+},
+{
+"name": "options.mp3",
+"size": 21468608,
+"digest": "sha256:6d8422197565a254a8a1e84859c07321e0ce44e2c77df1b9a1adb0ee2f392e41",
+"from": "conteudo"
+},
+{
+"name": "painlabyrinth.ogg",
+"size": 4191695,
+"digest": "sha256:b817c14acf0b87761bdffaaf302c60abfede18441a8e565994548894c9f05193",
+"from": "conteudo"
+},
+{
+"name": "peacefighter.ogg",
+"size": 4503897,
+"digest": "sha256:733ae41845efe1485b45274696ca7776a6257d3be9b767120a5b4b4a929b851f",
+"from": "conteudo"
+},
+{
+"name": "plazamanta.ogg",
+"size": 4639116,
+"digest": "sha256:146abbedd2b45b281119edf7defd10d87aa5df9512b924e42928d1353fa64b69",
+"from": "conteudo"
+},
+{
+"name": "praythelord.mp3",
+"size": 1455548,
+"digest": "sha256:d614774f087edaa46354b8cb53a008f35aca0c0c48bd8568e825312eb521cfdc",
+"from": "conteudo"
+},
+{
+"name": "PridemoorKeep.mp3",
+"size": 1118792,
+"digest": "sha256:47ab38427580e269d2214ea55fbeda2fb8377b21acbbd2180de3430306d8ef97",
+"from": "conteudo"
+},
+{
+"name": "RedSkull.mp3",
+"size": 2052930,
+"digest": "sha256:2632377f334122dc4da99e1372f7fca69ade13e8f90f776c9303a1e0a196f9d6",
+"from": "conteudo"
+},
+{
+"name": "rems.mp3",
+"size": 1872212,
+"digest": "sha256:46b1c0cfac50e3efc28b998716c52e9243199a2652d752c571838cf9c24e1e0b",
+"from": "conteudo"
+},
+{
+"name": "Resistance.mp3",
+"size": 1355793,
+"digest": "sha256:98b265fa1a5199a55619c3c767d6747f1d7b39fff3cb85fd4ab643692d51c5b3",
+"from": "conteudo"
+},
+{
+"name": "Ring.mp3",
+"size": 5267372,
+"digest": "sha256:ec8b7ddc7b083a46a5754dff2ddf7724e7a122969150d2421b39633316ac035a",
+"from": "conteudo"
+},
+{
+"name": "RockWall.mp3",
+"size": 1740297,
+"digest": "sha256:6549e1d09b77f812a03d327b643802dc3be25fd5a8644b15a06d3205891923f7",
+"from": "conteudo"
+},
+{
+"name": "Ryu_Theme.mp3",
+"size": 5451352,
+"digest": "sha256:541572ec5f0a97914962f3ecd99b7f9aa1973d3569e2545482a837b538628a96",
+"from": "conteudo"
+},
+{
+"name": "Seireitei_SocietyOfSpirits.mp3",
+"size": 4314787,
+"digest": "sha256:c8d0889748cbea28350c450a451116dd451bd3205bad469b94ed2db8101762b1",
+"from": "conteudo"
+},
+{
+"name": "select67.mp3",
+"size": 11995346,
+"digest": "sha256:c65823a7debdcae77c345e0a45ee7187db40fe209a7e8485ac41c0a4b193ea3d",
+"from": "conteudo"
+},
+{
+"name": "Senbonzakura.mp3",
+"size": 4216586,
+"digest": "sha256:085008952a298b88091e11d1d24a77cdebd3cb71f2a6f57f6c4cbc46f7abd67f",
+"from": "conteudo"
+},
+{
+"name": "shinagawa.mp3",
+"size": 3945236,
+"digest": "sha256:97bfd15d4595c85e60238b6702b7ffac5dc589f25ceb5ae0def94aa1655b95a2",
+"from": "conteudo"
+},
+{
+"name": "shinjuku.mp3",
+"size": 2134460,
+"digest": "sha256:679ac66f5e3113a36d29eb183b93bb9d81f83ef2aef1e9166ee1a6ea9c9bb15f",
+"from": "conteudo"
+},
+{
+"name": "Ship.mp3",
+"size": 8041533,
+"digest": "sha256:966d9f05e131460eb8c3d75266e90a69338e313551e0a057a017481158175b7f",
+"from": "conteudo"
+},
+{
+"name": "shrine2014.mp3",
+"size": 4143784,
+"digest": "sha256:124eab482f829723de52a245844cc8b7a1124ef022b47a60f0845dbdb7419766",
+"from": "conteudo"
+},
+{
+"name": "skygarden.mp3",
+"size": 2715476,
+"digest": "sha256:49a3d94e6574e01c9910488a79109ba1de421ac4a7dd67cf3bc0fdb97deee3fd",
+"from": "conteudo"
+},
+{
+"name": "SM64BowserInTheDarkWorld.mp3",
+"size": 3211944,
+"digest": "sha256:72e1f45c5ae757be12cd0c5124ed5b8088ebeaf6b4dd63ff17addccf89c258c0",
+"from": "conteudo"
+},
+{
+"name": "SnowAurora.mp3",
+"size": 8631944,
+"digest": "sha256:b7b3a9e11350e432e76b8d85fba4e261ea4d06d0b4c62220ef986b99292b929a",
+"from": "conteudo"
+},
+{
+"name": "someplace.mp3",
+"size": 723020,
+"digest": "sha256:d872e1f20602558314dea3a478b57e55da73660ca2b6d42b84706048fef0df4a",
+"from": "conteudo"
+},
+{
+"name": "sordid.mp3",
+"size": 872036,
+"digest": "sha256:837e81923460ba2c295a0b87ecb84a9a45eb6331fa0d68152c5adc543bcaf764",
+"from": "conteudo"
+},
+{
+"name": "SOUTHISLAND.mp3",
+"size": 4018669,
+"digest": "sha256:bbf02f74db69cd4df15c14017a2d78110c49ace82ba6ce5a187f3797e330fc4c",
+"from": "conteudo"
+},
+{
+"name": "southislandlovers.mp3",
+"size": 6538687,
+"digest": "sha256:7d473ff238fcc2ae4049f0bf1f6c953e6424a881bc2cbaeb09a565215ca3f1d8",
+"from": "conteudo"
+},
+{
+"name": "Stadium_1.mp3",
+"size": 4711235,
+"digest": "sha256:a21082744eafb2f8ac1aa59a6d93916f42b2db3e728f70328f0d9a4f348d86e4",
+"from": "conteudo"
+},
+{
+"name": "stage_backalley.ogg",
+"size": 3411224,
+"digest": "sha256:8c4e557e39c14000215d5b0a131c03fefa6ab03e048d6427ebe3a19bce98c582",
+"from": "conteudo"
+},
+{
+"name": "stage_catacombs.ogg",
+"size": 3767615,
+"digest": "sha256:dbf2c136a3f2d795ebeaa4a5111ae9dc2f2cab0a39633dbb3757322aa0f805e4",
+"from": "conteudo"
+},
+{
+"name": "stage_coast.ogg",
+"size": 2844021,
+"digest": "sha256:bb9064489b7d3bb7ab3f8369813ded543ddefb3fc0ad3ddcf3d6fdd9181caa14",
+"from": "conteudo"
+},
+{
+"name": "stage_crossing.ogg",
+"size": 3933992,
+"digest": "sha256:70d6d1d29c87be32b499cc37c0bf6a8a9c1785f5a964a4b97f396eab721c2f3f",
+"from": "conteudo"
+},
+{
+"name": "stage_dangerzone.ogg",
+"size": 3295920,
+"digest": "sha256:0847fd09463e3875bff02c15ee616f94850788427a6229ca7f4c2e7304e91601",
+"from": "conteudo"
+},
+{
+"name": "stage_fountain.ogg",
+"size": 2818050,
+"digest": "sha256:4cc4d2ec259103a46ef0ab35bc0f22186f56357981ff100465fb5bf150d30e8f",
+"from": "conteudo"
+},
+{
+"name": "stage_grassland.ogg",
+"size": 2375443,
+"digest": "sha256:efdf8c582dd36da6edd120279a61b6bf3b54c978ac43f37e39e7661e179140b3",
+"from": "conteudo"
+},
+{
+"name": "stage_grassland_night.ogg",
+"size": 2161713,
+"digest": "sha256:58c1885e649fd51dde2a1bf565799c44d9dc16520bb40b65e3227a140b5c413f",
+"from": "conteudo"
+},
+{
+"name": "stage_house.ogg",
+"size": 3052843,
+"digest": "sha256:e3fb5ce6a4b2ab0f191e5f7c2661119c1ee883935c77abdd3ef6b699494f4cf8",
+"from": "conteudo"
+},
+{
+"name": "stage_house_exterior.ogg",
+"size": 3035535,
+"digest": "sha256:df9ebe3b53a6c8aec27dc11490d60b7a5a6452c408be8c8a6b55c4114774361b",
+"from": "conteudo"
+},
+{
+"name": "stage_house_noon.ogg",
+"size": 3130624,
+"digest": "sha256:fa7fc1423112de55afe35b48bb4c264b6e80c16a61ab1e6f80b125ea5a31f065",
+"from": "conteudo"
+},
+{
+"name": "stage_park.ogg",
+"size": 2975964,
+"digest": "sha256:75ea44df27ef8266544bb2a5df89a0d92ccc72299dc5ecdf12ae65890b5810da",
+"from": "conteudo"
+},
+{
+"name": "stage_park_noon.ogg",
+"size": 2813328,
+"digest": "sha256:5dc277bfe76bc4424c1353138960819a56b194cb7940738e7a0ab7201d639f32",
+"from": "conteudo"
+},
+{
+"name": "stage_prisontower.ogg",
+"size": 3362954,
+"digest": "sha256:a9966f517c76d947d68910a3058764e24136298e75c759c766ef15dd1192abe9",
+"from": "conteudo"
+},
+{
+"name": "stage_rooftop.ogg",
+"size": 2440920,
+"digest": "sha256:2125fb69e3956341432424cda30765ad89e33f7f835344a2f0455d524fbc0a42",
+"from": "conteudo"
+},
+{
+"name": "stage_rosegarden.ogg",
+"size": 2435704,
+"digest": "sha256:0e3aba65b82e398678c86f321a7fbcb4308e210235bb1a46ceb6c62d8793158b",
+"from": "conteudo"
+},
+{
+"name": "stage_school.ogg",
+"size": 3953689,
+"digest": "sha256:ba5033325654688cb2fe048da623a80de23b5092e065eac8cebd63735421429e",
+"from": "conteudo"
+},
+{
+"name": "stage_school_evening.ogg",
+"size": 3354071,
+"digest": "sha256:d26d5570bcab3f0592f421561d246f89ef9e6818b1a3408e72be1b063345cd8f",
+"from": "conteudo"
+},
+{
+"name": "stage_sink.ogg",
+"size": 2788266,
+"digest": "sha256:d3d81edeada2fb5bd6560c0d59af2996ee592f293434a31b5d52b1e67c111e31",
+"from": "conteudo"
+},
+{
+"name": "stage_street_storage.ogg",
+"size": 2688527,
+"digest": "sha256:14031c27a7dac4feda5e1d73f52a908be0c809e3722a8e5ab2dc95136fd74d16",
+"from": "conteudo"
+},
+{
+"name": "stage_training.ogg",
+"size": 3126075,
+"digest": "sha256:572e0bfc9ef853a8d7b4c482775375643ba84925e9426d68cba082289f1e1fee",
+"from": "conteudo"
+},
+{
+"name": "stage_training_battle.ogg",
+"size": 2821404,
+"digest": "sha256:f800c21edf0dfd0a08642afe937015754ea8e1f021e0626f9844d2126a9bfe7a",
+"from": "conteudo"
+},
+{
+"name": "stonedistrict.mp3",
+"size": 2221988,
+"digest": "sha256:d4c857593b97f061ad06331f46642a42ee50c65f188203952d1275fe00c1ce0a",
+"from": "conteudo"
+},
+{
+"name": "stoplook.mp3",
+"size": 1528412,
+"digest": "sha256:e3095905c9969c924b9705f5ce7eedc5f513520aefdb146990aed0fa3fabe705",
+"from": "conteudo"
+},
+{
+"name": "StormApproaching.mp3",
+"size": 7993785,
+"digest": "sha256:7c58ffd0726522d32e32e6959d966f2dad9c6fd4855b199162e86aaf2863a410",
+"from": "conteudo"
+},
+{
+"name": "sunset.mp3",
+"size": 5601826,
+"digest": "sha256:29de3dc0047777a2b11aba6490dbba89c1ef8e921227f321245a4a0b176d6597",
+"from": "conteudo"
+},
+{
+"name": "SunsetRoad.mp3",
+"size": 1993802,
+"digest": "sha256:0fdd14adff061b41ddd472a0cbe4a0ff19bfcef6c10c2e193d647ee544c2eea0",
+"from": "conteudo"
+},
+{
+"name": "Swamp.mp3",
+"size": 2419610,
+"digest": "sha256:34f93ca62cf5b2e2d3fd3ac7ac892f68420a1c7286ff1f96565d9b8837b9f926",
+"from": "conteudo"
+},
+{
+"name": "SwampyEstuary.mp3",
+"size": 1555141,
+"digest": "sha256:f3f7152d5c67e8db6bce323b0a45d7442bce2a657661d24e6edec4c0b6b90225",
+"from": "conteudo"
+},
+{
+"name": "TempestPeak.mp3",
+"size": 1084937,
+"digest": "sha256:4396b79ea67c06f89c045587e2f8b994f7cd07a4fc35716b1903b3517226bb98",
+"from": "conteudo"
+},
+{
+"name": "Theme_of_Hidden_Character.mp3",
+"size": 3607779,
+"digest": "sha256:e062c8eded00dcedcea6e2919da7bfdb6c27ff9d29895a32e6853745e59b7022",
+"from": "conteudo"
+},
+{
+"name": "theseguys.mp3",
+"size": 1880876,
+"digest": "sha256:d1440d0c6403a4832f26c15bca46767e70eae814029c161dd50aefc5964c02cd",
+"from": "conteudo"
+},
+{
+"name": "The_Same_Blue_Sky.mp3",
+"size": 8520044,
+"digest": "sha256:5b0c9df8a2e3f472a264edf0682e742748f54753381e9953ea5bbdf0058b109b",
+"from": "conteudo"
+},
+{
+"name": "thumos.ogg",
+"size": 2443871,
+"digest": "sha256:0812afadae3e53a4836612e97d653c4d12f7dfd2e4a1390555230b4c1d225d6e",
+"from": "conteudo"
+},
+{
+"name": "timemachine.mp3",
+"size": 1991900,
+"digest": "sha256:c35d3968e064c5d6d6ad9eeef9214ce17cc6fe65fc6a48de58b7807be3781b50",
+"from": "conteudo"
+},
+{
+"name": "townsquare.ogg",
+"size": 4057832,
+"digest": "sha256:8fa75ebeaa76739acd6a78a4d3de83adcb1fc8db058134a325235761283fa152",
+"from": "conteudo"
+},
+{
+"name": "tragictheory.mp3",
+"size": 3984692,
+"digest": "sha256:eae34bd4a796ac172ef9410acc01f1b653ec0f7b480528c6fd1acd87f41b0913",
+"from": "conteudo"
+},
+{
+"name": "TreetopLodge.mp3",
+"size": 1393809,
+"digest": "sha256:e28fb50a199cd0ca30c68b4917e0afab88efdbf043b3e3352f2b45b3bb900d83",
+"from": "conteudo"
+},
+{
+"name": "twosteps.mp3",
+"size": 1867388,
+"digest": "sha256:6d96e837f953acce9d9a1ed579c01bcf1b012d1c64b68b98cdbb7be5f29d19ea",
+"from": "conteudo"
+},
+{
+"name": "Varna.mp3",
+"size": 37182764,
+"digest": "sha256:95a09bfbcbe6cb158144e010f16a2e4e56b9a3566c521b8fda0d7498079d9f5e",
+"from": "conteudo"
+},
+{
+"name": "velanova.mp3",
+"size": 7220267,
+"digest": "sha256:9f71146b569f585c34263daa91f426d5bf589c8c5621d689050b1ec0f4feecdb",
+"from": "conteudo"
+},
+{
+"name": "Video_Soundtrack__The_Final_Battle__FINAL_FANTASY_IV_.mp3",
+"size": 2410797,
+"digest": "sha256:306ffa8da6e8dd14c30251df37ea5fafada01bffb6cb64f73738adf94ffb52a4",
+"from": "conteudo"
+},
+{
+"name": "VP_Training_Room.mp3",
+"size": 9052139,
+"digest": "sha256:715745aacc3fe642adf6381df204c85586933cae33bc3acf6e43298ab770e7e2",
+"from": "conteudo"
+},
+{
+"name": "Vrtra.mp3",
+"size": 1511939,
+"digest": "sha256:a46b5f5b5ae058ef2074ce9f9ed562a458949f03c5b5e6addce4f1338eec515e",
+"from": "conteudo"
+},
+{
+"name": "Waterfall.mp3",
+"size": 1139736,
+"digest": "sha256:bf522bcb10dbd2b899275fa067f4a441da94dcb759377da440a47a25adb4acd8",
+"from": "conteudo"
+},
+{
+"name": "WaterPillar.mp3",
+"size": 8356091,
+"digest": "sha256:35e57be1cbc921f9d144dd7a40b09e4fa34deb142e47494986532403802c35fa",
+"from": "conteudo"
+},
+{
+"name": "welcome.mp3",
+"size": 1290035,
+"digest": "sha256:ccce63b9890a9c65d71ba4cd958da96f84bd1c8f71e200b52216dcf0d460cdcd",
+"from": "conteudo"
+},
+{
+"name": "whitedesert.mp3",
+"size": 2312108,
+"digest": "sha256:951901a555cc0bd9d942dc7870c93a873b82e7b9b26698a9262bffe201faccbe",
+"from": "conteudo"
+},
+{
+"name": "wildcard.mp3",
+"size": 5238860,
+"digest": "sha256:4a45cf7a1e6f0b0f2dae4f9f14cfbcb151917e9f271dc14941fd3088050fd23e",
+"from": "conteudo"
+},
+{
+"name": "WinterBridge.mp3",
+"size": 1403213,
+"digest": "sha256:588593b5ae7f4cc3adef49bbf363b503dcc87924a52ea9cc207d69612cf33569",
+"from": "conteudo"
+},
+{
+"name": "WinterMountain.mp3",
+"size": 2711346,
+"digest": "sha256:363661b8be6ca147e8cc57697f9ccb68c7c99b407c0b2bd2f275b86cb3957dd4",
+"from": "conteudo"
+},
+{
+"name": "Zeromus_Battle.mp3",
+"size": 6124605,
+"digest": "sha256:952be942e0581f99110bb865cca46c6081618eddb57e10ef0ce142845b1d9239",
+"from": "conteudo"
+},
+{
+"name": "zodyl.mp3",
+"size": 2917844,
+"digest": "sha256:e837bd3e0f67a60d9f3be75489d0b4ad30776459c25d6d3c677d520d12629a9a",
+"from": "conteudo"
+},
+{
+"name": "ZZZ-Belobog_Heavy_Industries.mp3",
+"size": 4703661,
+"digest": "sha256:de191e3f9d258596b24256a7fb3eb19363da8c3aeb83a90e903081847107dbdb",
+"from": "conteudo"
+}
+]
+}
